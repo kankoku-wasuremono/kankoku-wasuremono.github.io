@@ -1,0 +1,45 @@
+/* ガイドページ共通。トップページと同じ「白地+ネイビー+Noto Sans JP」 */
+:root{color-scheme:light;--ink:#1a1e24;--mute:#5b636f;--line:#dfe3e9;--sand:#f3f5f8;--navy:#0b2b5c;--sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;--latin:"Inter","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/2 var(--sans);letter-spacing:.04em;word-break:keep-all;overflow-wrap:anywhere;line-break:strict;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}
+.top{border-bottom:1px solid var(--line);background:#fff}
+.top .in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:14px max(5vw,20px)}
+.brand{color:inherit;text-decoration:none;margin-right:auto;line-height:1.2}
+.brand b{display:block;font-weight:700;font-size:16px;letter-spacing:.1em}
+.brand span{font-family:var(--latin);font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.2em;color:var(--mute)}
+.ig{display:flex;align-items:center;gap:7px;color:var(--ink);text-decoration:none;font-family:var(--latin);font-size:13px}
+.igi{width:20px;height:20px;flex:none}
+.go{border:1px solid var(--navy);color:var(--navy);text-decoration:none;font-size:13px;letter-spacing:.1em;padding:7px 16px}
+.go{white-space:nowrap}
+@media(max-width:600px){.ig span{display:none}}
+@media(max-width:420px){.brand span{letter-spacing:.1em;font-size:9px;white-space:nowrap}.top .in{gap:12px}.go{padding:7px 12px}}
+main{max-width:760px;margin:0 auto;padding:clamp(40px,7vw,80px) max(6vw,20px) 80px}
+.crumb{font-size:12px;color:var(--mute);margin-bottom:28px}
+.crumb a{color:var(--mute)}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:var(--latin);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:var(--navy);margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--navy)}
+h1{font-size:clamp(25px,3.6vw,34px);line-height:1.55;letter-spacing:.04em;margin:0 0 24px}
+h2{font-size:21px;line-height:1.6;margin:56px 0 16px;padding-top:28px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:28px 0 8px}
+p{margin:0 0 1.2em}
+.lead{color:var(--mute)}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 52px}
+ol.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:0;font-family:var(--latin);font-weight:600;font-size:22px;color:var(--navy);line-height:1.6}
+ul.check{margin:0 0 1.2em;padding:0;list-style:none}
+ul.check li{position:relative;padding:3px 0 3px 20px}
+ul.check li::before{content:"";position:absolute;left:0;top:17px;width:10px;height:2px;background:var(--navy)}
+.note{background:var(--sand);border-left:3px solid var(--navy);padding:18px 22px;font-size:15px;color:var(--mute);margin:24px 0}
+.cta{margin:64px 0 0;padding:clamp(26px,5vw,40px);background:var(--navy);color:#fff}
+.cta h2{margin:0 0 12px;padding:0;border:0;color:#fff}
+.cta p{color:rgba(255,255,255,.8);font-size:15px}
+.cta .btn{display:inline-flex;align-items:center;gap:24px;min-height:54px;padding:0 26px 0 30px;background:#fff;color:var(--navy);text-decoration:none;font-weight:500;letter-spacing:.1em;margin:8px 12px 0 0}
+.cta .btn::after{content:"";width:18px;height:1px;background:currentColor}
+.cta .sub{display:inline-flex;align-items:center;gap:8px;color:#fff;font-family:var(--latin);font-size:14px;margin-top:14px}
+.more{margin-top:48px}
+.more a{display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.more a:last-child{border-bottom:1px solid var(--line)}
+.more a::after{content:" →";color:var(--navy)}
+footer{background:#071a38;color:#c6cfdc;padding:40px 20px;font-size:13px;text-align:center}
+footer a{color:#fff}

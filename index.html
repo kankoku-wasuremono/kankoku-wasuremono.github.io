@@ -3,7 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>韓国忘れ物レスキュー</title>
+<title>韓国忘れ物レスキュー|韓国・ソウルの忘れ物を回収して日本へ発送</title>
+<link rel="canonical" href="https://kankoku-wasuremono.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="韓国忘れ物レスキュー">
+<meta property="og:title" content="韓国忘れ物レスキュー|韓国・ソウルの忘れ物を回収して日本へ発送">
+<meta property="og:description" content="ホテル、タクシー、地下鉄、カフェ。韓国に置いてきた物を、ソウルに住む韓国人が迎えに行き、日本までお届けします。手数料0円、送料のみ実費。">
+<meta property="og:url" content="https://kankoku-wasuremono.github.io/">
+<meta property="og:image" content="https://kankoku-wasuremono.github.io/assets/hero-wide.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://kankoku-wasuremono.github.io/#service",
+      "name": "韓国忘れ物レスキュー",
+      "alternateName": "Kankoku Wasuremono Rescue",
+      "url": "https://kankoku-wasuremono.github.io/",
+      "image": "https://kankoku-wasuremono.github.io/assets/hero-wide.jpg",
+      "description": "韓国旅行で忘れ物をした方のために、ソウルに住む韓国人が施設への問い合わせ・回収・梱包を行い、日本へ発送します。手数料0円、送料のみ実費。",
+      "areaServed": [{"@type": "City", "name": "Seoul"}, {"@type": "Country", "name": "Japan"}],
+      "address": {"@type": "PostalAddress", "addressLocality": "Seoul", "addressCountry": "KR"},
+      "availableLanguage": ["ja", "ko"],
+      "priceRange": "手数料0円(送料のみ実費)",
+      "sameAs": ["https://www.instagram.com/wasuremono.seoul/"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "帰国してから気づきました。まだ間に合いますか?", "acceptedAnswer": {"@type": "Answer", "text": "保管期間は施設ごとに違って、短いところもあります。気づいた時点で、すぐご相談ください。保管期限もこちらで確認します。"}},
+        {"@type": "Question", "name": "本当に手数料0円なんですか?", "acceptedAnswer": {"@type": "Answer", "text": "本当です。ご負担いただくのは日本への送料だけ。その代わり、探して届けるまでの道のりを、ショート動画として紹介させてください。"}},
+        {"@type": "Question", "name": "どこに忘れたか、はっきり覚えていません。", "acceptedAnswer": {"@type": "Answer", "text": "よくあることです。泊まったホテル、タクシーに乗った時間帯、使ったカードなど、手がかりをもらえれば候補を順番にあたります。"}},
+        {"@type": "Question", "name": "見つからなかったら、費用はかかりますか?", "acceptedAnswer": {"@type": "Answer", "text": "かかりません。発送しなければ、送料も発生しません。"}},
+        {"@type": "Question", "name": "ソウル以外でも対応できますか?", "acceptedAnswer": {"@type": "Answer", "text": "釜山や済州などは、行けるかどうかを確認してお返事します。まずはご相談ください。"}}
+      ]
+    }
+  ]
+}
+</script>
 <meta name="claude:search" content="韓国旅行で忘れ物をした日本人旅行者向けに、ソウル在住の韓国人が回収と日本への発送を引き受けるサービスのサイト。忘れ物ひとつごとに、迎えに行く・送り出す・受け取るの三つの場面をショート動画にする物語仕立て。ソウルの街並みの動画の全画面ヒーロー、物語の三場面、公開した物語の一覧、対応場所、料金、依頼の流れ、注意事項、よくある質問、相談フォームがある。">
 <meta name="description" content="貴方のやる気までは、忘れない様に。韓国に置いてきた物を、ソウルに住む韓国人が迎えに行き、日本までお届けします。その道のりは一本のショート動画に。手数料0円、送料のみ実費。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,11 +86,17 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .top nav{display:flex;gap:26px;font-size:13px;letter-spacing:.12em}
 .top nav a{color:inherit;text-decoration:none;padding:6px 0}
 .top nav .go{border:1px solid currentColor;padding:7px 16px}
-@media(max-width:860px){.top nav a:not(.go){display:none}}
+.top nav{align-items:center}
+.top nav .ig{display:flex;align-items:center;gap:7px;font-family:var(--latin);letter-spacing:.04em}
+.igi{width:20px;height:20px;flex:none}
+@media(max-width:1060px){.top nav .ig span{display:none}}
+.top nav .go{white-space:nowrap}
+@media(max-width:860px){.top nav a:not(.go):not(.ig){display:none}.top nav{gap:16px}}
+@media(max-width:420px){.brand span{letter-spacing:.1em;font-size:9px;white-space:nowrap}.top .wrap{gap:12px}.top nav .go{padding:7px 12px}}
 </style>
 <header class="top" id="top"><div class="wrap">
   <a class="brand" href="#"><b>韓国忘れ物レスキュー</b><span>Kankoku Wasuremono Rescue</span></a>
-  <nav><a href="#story">三つの場面</a><a href="#places">対応場所</a><a href="#price">料金</a><a href="#faq">よくある<wbr>ご質問</a><a class="go" href="#form">相談する</a></nav>
+  <nav><a href="#story">三つの場面</a><a href="#places">対応場所</a><a href="#price">料金</a><a href="#faq">よくある<wbr>ご質問</a><a class="ig" href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener" aria-label="Instagram @wasuremono.seoul"><svg class="igi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>@wasuremono.seoul</span></a><a class="go" href="#form">相談する</a></nav>
 </div></header>
 
 <style>
@@ -68,6 +114,10 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .hero .btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 .hero .terms{font-size:13px;letter-spacing:.14em;opacity:.9}
 .hero .terms i{display:inline-block;width:24px;height:1px;background:var(--dusk);vertical-align:middle;margin:0 10px}
+.hero-ig{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;font-size:13px}
+.hero-ig b{font-family:var(--latin);font-weight:600;font-size:15px;letter-spacing:.04em}
+.hero-ig span{opacity:.75;letter-spacing:.06em}
+.hero-ig:hover b{text-decoration:underline;text-underline-offset:4px}
 </style>
 <section class="hero" aria-label="ソウルの街並みの映像">
   <div class="media" id="heroMedia"></div>
@@ -80,6 +130,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
       <a class="btn" href="#form">無料で<wbr>相談する</a>
       <span class="terms">手数料 0円<i></i>送料のみ実費</span>
     </div>
+    <a class="hero-ig" href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener"><svg class="igi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><b>@wasuremono.seoul</b><span>物語は<wbr>Instagramで<wbr>公開していきます</span></a>
   </div>
 </section>
 
@@ -164,12 +215,14 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .reel .ep{min-height:210px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);display:flex;flex-direction:column;justify-content:space-between;padding:22px;color:var(--mute)}
 .reel .ep b{font-family:var(--latin);font-weight:600;font-size:13px;text-transform:uppercase;color:var(--navy);letter-spacing:.18em}
 .reel .ep span{font-size:13px;letter-spacing:.08em}
+.igbtn{margin-top:32px}.igbtn span{display:inline-flex;align-items:center;gap:10px}
+a.ink{color:var(--navy);font-family:var(--latin);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:700px){.reel{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.reel .ep{padding:14px;min-height:160px}.reel .ep b{font-size:11px;letter-spacing:.12em;white-space:nowrap}.reel .ep span{font-size:11px}}
 </style>
 <section class="band films" id="films"><div class="wrap">
   <span class="eyebrow">Stories so far</span>
   <h2>これまでの物語</h2>
-  <p class="lead">公開した物語は、<wbr>ここに<wbr>並べていきます。<br>
+  <p class="lead">公開した物語は、<wbr>ここと<wbr>Instagram<wbr>(<a class="ink" href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener">@wasuremono.seoul</a>)に<wbr>並べていきます。<br>
   正直に言うと、<wbr>まだ<wbr>一本もありません!<br>
   忘れ物から<wbr>繋がる<wbr>大切なご縁を、<wbr>お待ちしております!</p>
   <div class="reel">
@@ -177,6 +230,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
     <div class="ep"><b>File 002</b><span>準備中</span></div>
     <div class="ep"><b>File 003</b><span>準備中</span></div>
   </div>
+  <a class="btn igbtn" href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener"><span><svg class="igi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Instagramを見る</span></a>
 </div></section>
 
 <style>
@@ -188,6 +242,12 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .place h3{font-size:18px;margin-bottom:8px}
 .place p{margin:0;color:var(--mute);font-size:14px}
 .air{margin-top:36px;font-size:14px;color:var(--mute);max-width:44em}
+.guides{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.guides h3{grid-column:1/-1;background:var(--sand);margin:0;padding:14px 22px;font-size:15px}
+.guides a{background:#fff;padding:20px 22px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.guides a::after{content:"→";color:var(--navy)}
+.guides a:hover{color:var(--navy)}
+@media(max-width:760px){.guides{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.places{grid-template-columns:repeat(2,minmax(0,1fr))}.place:nth-child(n){padding-left:24px;border-left:1px solid var(--line)}.place:nth-child(2n+1){padding-left:0;border-left:0}}
 @media(max-width:560px){.places{grid-template-columns:minmax(0,1fr)}.place:nth-child(n){padding:26px 0;border-left:0}}
 </style>
@@ -205,6 +265,12 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
     <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M18 4l12 4.5V17c0 8-5.5 12.5-12 15-6.5-2.5-12-7-12-15V8.5z"/><path d="M13 18l4 4 7-8"/></svg><h3>警察に<wbr>届いた物</h3><p>韓国警察の<wbr>遺失物システムで<wbr>照会して、<wbr>受け取りまで<wbr>対応します。</p></div>
   </div>
   <p class="air">空港での<wbr>忘れ物は、<wbr>空港の<wbr>遺失物センターと<wbr>国際宅配便の<wbr>公式サービスで、<wbr>ご自分で<wbr>日本へ<wbr>送れる<wbr>場合があります。<wbr>そのときは<wbr>手順を<wbr>お伝えします<wbr>(もちろん無料です)。</p>
+  <div class="guides">
+    <h3>自分で探してみたい方へ</h3>
+    <a href="guide/hotel.html">ホテルに<wbr>忘れ物をしたときの<wbr>探し方</a>
+    <a href="guide/taxi.html">タクシーに<wbr>忘れ物をしたときの<wbr>探し方</a>
+    <a href="guide/subway.html">地下鉄・<wbr>バスに<wbr>忘れ物をしたときの<wbr>探し方</a>
+  </div>
 </div></section>
 
 <style>
@@ -251,7 +317,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 <section class="band" id="flow"><div class="wrap">
   <span class="eyebrow">Flow</span>
   <h2>お手元に<wbr>届くまで。</h2>
-  <p class="lead">やりとりは、<wbr>すべて日本語で。<wbr>メール<wbr>(または<wbr>InstagramのDM)で、<wbr>進み具合を<wbr>そのつど<wbr>お知らせします。</p>
+  <p class="lead">やりとりは、<wbr>すべて日本語で。<wbr>メール<wbr>(または<wbr>InstagramのDM <a class="ink" href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener">@wasuremono.seoul</a>)で、<wbr>進み具合を<wbr>そのつど<wbr>お知らせします。</p>
   <ol class="steps">
     <li><div><h3>フォームから<wbr>相談<wbr>(無料)</h3><p>いつ、<wbr>どこで、<wbr>何を<wbr>忘れたか。<wbr>分かるところだけで<wbr>大丈夫です。</p></div></li>
     <li><div><h3>わたしが<wbr>現地に<wbr>確認します<span class="tag">Chapter 01</span></h3><p>施設や<wbr>タクシー会社に<wbr>韓国語で<wbr>問い合わせて、<wbr>保管されているかを<wbr>確かめます。</p></div></li>
@@ -311,7 +377,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
   <h2>よくある<wbr>ご質問</h2>
   <details><summary>帰国してから<wbr>気づきました。<wbr>まだ<wbr>間に合いますか?</summary><p>保管期間は<wbr>施設ごとに<wbr>違って、<wbr>短いところもあります。<wbr>気づいた時点で、<wbr>すぐ<wbr>ご相談ください。<wbr>保管期限も<wbr>こちらで<wbr>確認します。</p></details>
   <details><summary>本当に<wbr>手数料0円なんですか?</summary><p>本当です。<wbr>ご負担いただくのは<wbr>日本への<wbr>送料だけ。<wbr>その代わり、<wbr>探して<wbr>届けるまでの<wbr>道のりを、<wbr>ショート動画として<wbr>紹介させてください。</p></details>
-  <details><summary>撮った動画は、<wbr>どこで<wbr>公開されますか?</summary><p>韓国忘れ物レスキューの<wbr>SNS<wbr>(InstagramやTikTokなど)で、<wbr>ショート動画として<wbr>公開します。<wbr>顔、<wbr>名前、<wbr>住所、<wbr>ホテル名など、<wbr>あなたや<wbr>場所が<wbr>分かるものは<wbr>映さないか、<wbr>ぼかします。<wbr>公開前に<wbr>見ておきたい方には、<wbr>先に<wbr>お送りします。</p></details>
+  <details><summary>撮った動画は、<wbr>どこで<wbr>公開されますか?</summary><p>韓国忘れ物レスキューの<wbr>SNS<wbr>(Instagram <a class="ink" href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener">@wasuremono.seoul</a> や<wbr>TikTokなど)で、<wbr>ショート動画として<wbr>公開します。<wbr>顔、<wbr>名前、<wbr>住所、<wbr>ホテル名など、<wbr>あなたや<wbr>場所が<wbr>分かるものは<wbr>映さないか、<wbr>ぼかします。<wbr>公開前に<wbr>見ておきたい方には、<wbr>先に<wbr>お送りします。</p></details>
   <details><summary>受け取りの<wbr>動画を撮るのは、<wbr>ちょっと<wbr>恥ずかしいです。</summary><p>無理しなくて<wbr>大丈夫です。<wbr>そのときは、<wbr>わたしが撮った<wbr>「迎えに行く」と<wbr>「送り出す」の<wbr>場面だけで<wbr>一本にします。<wbr>ただ、<wbr>手数料0円は<wbr>物語を<wbr>紹介させてもらうことが<wbr>前提なので、<wbr>SNSでの紹介<wbr>そのものは<wbr>ご了承ください。</p></details>
   <details><summary>どこに<wbr>忘れたか、<wbr>はっきり<wbr>覚えていません。</summary><p>よくあることです。<wbr>泊まったホテル、<wbr>タクシーに<wbr>乗った時間帯、<wbr>使ったカードなど、<wbr>手がかりを<wbr>もらえれば<wbr>候補を<wbr>順番に<wbr>あたります。</p></details>
   <details><summary>どのくらい<wbr>時間がかかりますか?</summary><p>ひとりで<wbr>やっているので、<wbr>ご依頼の<wbr>状況によっては<wbr>お時間を<wbr>いただきます。<wbr>保管期限に<wbr>間に合わなさそうなときなど、<wbr>時間がかかりそうなら<wbr>先に<wbr>ご連絡します。</p></details>
@@ -375,6 +441,7 @@ form.sent.ok .done.ok,form.sent.mail .done.mail{display:block}
       <li>タクシーの<wbr>領収書や<wbr>カード明細、<wbr>配車アプリの<wbr>履歴</li>
       <li>最後に<wbr>見た<wbr>時間と<wbr>場所</li>
     </ul>
+    <a class="btn igbtn" href="https://ig.me/m/wasuremono.seoul" target="_blank" rel="noopener"><span><svg class="igi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>InstagramでDMする</span></a>
   </div>
   <form id="req" novalidate>
     <div class="fields">
@@ -413,10 +480,13 @@ form.sent.ok .done.ok,form.sent.mail .done.mail{display:block}
 footer{background:#071a38;color:#c6cfdc;padding:56px max(6vw,20px) 48px;font-size:13px;text-align:center}
 footer .en{display:block;font-size:14px;text-transform:uppercase;letter-spacing:.24em;color:#ffffff;margin-bottom:6px}
 footer p{margin:6px 0}
+.foot-ig{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-family:var(--latin);font-weight:500;letter-spacing:.04em;margin-top:8px}
+.foot-ig:hover{text-decoration:underline;text-underline-offset:4px}
 </style>
 <footer>
   <span class="en">Kankoku Wasuremono Rescue</span>
   <p>韓国忘れ物レスキュー|ソウル</p>
+  <p><a class="foot-ig" href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener"><svg class="igi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>@wasuremono.seoul</a></p>
   <p>お問い合わせ:<span class="addr"></span></p>
 </footer>
 

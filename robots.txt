@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kankoku-wasuremono.github.io/sitemap.xml
