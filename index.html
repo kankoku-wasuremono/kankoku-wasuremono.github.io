@@ -4,28 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>韓国忘れ物レスキュー</title>
-<meta name="claude:search" content="韓国旅行で忘れ物をした日本人旅行者向けの、回収と日本への発送を引き受けるサービスのサイト。ソウルの街並みの動画が流れる全画面のヒーローに、明朝体の白い文字が重なる落ち着いた旅行サイト風のデザイン。対応場所、料金、依頼の流れ、注意事項、よくある質問、メール相談フォームがある。">
-<meta name="description" content="貴方のやる気までは、忘れない様に。韓国に置いてきた物を、韓国人スタッフが現地で確認・回収し、日本までお届けします。手数料0円、送料のみ実費。">
+<meta name="claude:search" content="韓国旅行で忘れ物をした日本人旅行者向けに、ソウル在住の韓国人が回収と日本への発送を引き受けるサービスのサイト。忘れ物ひとつごとに、迎えに行く・送り出す・受け取るの三つの場面をショート動画にする物語仕立て。ソウルの街並みの動画の全画面ヒーロー、物語の三場面、公開した物語の一覧、対応場所、料金、依頼の流れ、注意事項、よくある質問、相談フォームがある。">
+<meta name="description" content="貴方のやる気までは、忘れない様に。韓国に置いてきた物を、ソウルに住む韓国人が迎えに行き、日本までお届けします。その道のりは一本のショート動画に。手数料0円、送料のみ実費。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: 静かで、あたたかい。旅の余韻を手渡すような語り口。条件は正確に
-   IDEA: 旅の写真集(フォトブック)。全画面のソウルの映像から始まり、余白の多い頁をめくっていく
-   PICTURE: ソウルの路地・銀杏・南山タワーの影が流れる全画面ループ映像、その上に白い明朝の一行
-   COLOUR/TYPE: アイボリー・チャコール・ディープネイビー、差し色に古金と夕焼けをほんの少し / Shippori Mincho + Cormorant Garamond + 本文 Zen Kaku Gothic New
-   LAYOUT: 全画面ヒーロー → 写真と文の見開き → 場所 → 料金 → 流れ → 写真の間 → 注意(ネイビー) → FAQ → 相談フォーム → フッター */
-:root{color-scheme:light dark;--bg:light-dark(#f6f1e7,#12161f);--paper:light-dark(#fbf8f2,#181d28);--sand:light-dark(#ece4d4,#1c2230);--ink:light-dark(#2a2826,#ece6da);--mute:light-dark(#6b645a,#a9a294);--line:light-dark(rgba(42,40,38,.15),rgba(236,230,218,.14));--navy:#142033;--gold:light-dark(#a07f4c,#c9a56c);--dusk:#d4824e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: ソウルに住む本人が、手紙みたいに話しかける。かしこまりすぎず、条件だけは正確に
+   IDEA: 忘れ物ひとつ=ショート動画一本。「迎えに行く→送り出す→受け取る」の三場面
+   PICTURE: ソウルの路地の全画面ループ映像、縦長のショート動画のフレームに字幕が一行
+   COLOUR/TYPE: 日本の企業サイトのように白地+ネイビー一色、細い罫線。差し色の赤はごく小さく / Noto Sans JP + 英字ラベル Inter
+   LAYOUT: 全画面ヒーロー → はじめに → 三つの場面 → これまでの物語 → 場所 → 料金 → 流れ → 写真の間 → 注意(ネイビー) → FAQ → 相談フォーム → フッター */
+:root{color-scheme:light;--bg:#ffffff;--paper:#ffffff;--sand:#f3f5f8;--ink:#1a1e24;--mute:#5b636f;--line:#dfe3e9;--navy:#0b2b5c;--gold:#0b2b5c;--dusk:#c8102e;--sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;--latin:"Inter","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.95 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;letter-spacing:.02em;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere;line-break:strict;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:500;line-height:1.5;letter-spacing:.06em;text-wrap:balance;margin:0}
-h2{font-size:clamp(25px,3.2vw,34px);margin-bottom:18px}
-.en{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:.02em}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.95 var(--sans);letter-spacing:.04em;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere;line-break:strict;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--sans);font-weight:700;line-height:1.55;letter-spacing:.05em;margin:0}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:22px}
+.en{font-family:var(--latin);font-weight:500;letter-spacing:.08em}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:var(--latin);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:var(--navy);margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--navy)}
 .band{padding:clamp(72px,10vw,140px) max(6vw,20px)}.wrap{max-width:1080px;margin:0 auto}
-.lead{color:var(--mute);max-width:36em;margin:0 0 44px}
-p,li,summary,label,legend{text-wrap:pretty}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 34px;border:1px solid currentColor;border-radius:2px;color:inherit;text-decoration:none;font:inherit;font-size:15px;letter-spacing:.12em;background:transparent;cursor:pointer;transition:background .3s,color .3s}
+.lead{color:var(--mute);max-width:34em;margin:0 0 48px}
+.sp{display:none}@media(max-width:560px){.sp{display:inline}.pc{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;min-height:56px;padding:0 26px 0 30px;border:1px solid var(--navy);border-radius:0;color:#fff;text-decoration:none;font:inherit;font-size:15px;font-weight:500;letter-spacing:.1em;background:var(--navy);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn::after{content:"";width:18px;height:1px;background:currentColor;box-shadow:none;transition:transform .25s}
+.btn:hover{background:#fff;color:var(--navy)}.btn:hover::after{transform:translateX(4px)}
 a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--dusk);outline-offset:3px}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -38,16 +41,16 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .top.solid{background:color-mix(in srgb,var(--bg) 94%,transparent);color:var(--ink);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(8px)}
 .top .wrap{max-width:1240px;display:flex;align-items:center;gap:20px;padding:16px max(5vw,20px)}
 .brand{color:inherit;text-decoration:none;margin-right:auto;line-height:1.2}
-.brand b{display:block;font-family:"Shippori Mincho",serif;font-weight:500;font-size:17px;letter-spacing:.12em}
-.brand span{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:13px;opacity:.75}
+.brand b{display:block;font-weight:700;font-size:17px;letter-spacing:.1em}
+.brand span{font-family:var(--latin);font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.2em;opacity:.75}
 .top nav{display:flex;gap:26px;font-size:13px;letter-spacing:.12em}
 .top nav a{color:inherit;text-decoration:none;padding:6px 0}
 .top nav .go{border:1px solid currentColor;padding:7px 16px}
-@media(max-width:760px){.top nav a:not(.go){display:none}}
+@media(max-width:860px){.top nav a:not(.go){display:none}}
 </style>
 <header class="top" id="top"><div class="wrap">
   <a class="brand" href="#"><b>韓国忘れ物レスキュー</b><span>Kankoku Wasuremono Rescue</span></a>
-  <nav><a href="#places">対応場所</a><a href="#price">料金</a><a href="#flow">ご依頼の<wbr>流れ</a><a href="#faq">よくある<wbr>ご質問</a><a class="go" href="#form">相談する</a></nav>
+  <nav><a href="#story">三つの場面</a><a href="#places">対応場所</a><a href="#price">料金</a><a href="#faq">よくある<wbr>ご質問</a><a class="go" href="#form">相談する</a></nav>
 </div></header>
 
 <style>
@@ -55,13 +58,14 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .hero .media{position:absolute;inset:0;background-size:cover;background-position:center}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease}
 .hero video.on{opacity:1}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,22,.55) 0%,rgba(8,12,22,.12) 28%,rgba(8,12,22,.2) 52%,rgba(8,12,22,.82) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,22,.55) 0%,rgba(8,12,22,.12) 28%,rgba(8,12,22,.2) 52%,rgba(8,12,22,.85) 100%)}
 .hero .copy{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;padding:0 max(6vw,22px) clamp(56px,9vh,104px)}
-.hero h1{font-size:clamp(30px,5vw,58px);line-height:1.55;letter-spacing:.08em;font-weight:500;text-shadow:0 2px 24px rgba(0,0,0,.25)}
-.hero .tagline{font-family:"Shippori Mincho",serif;font-size:clamp(16px,1.8vw,20px);letter-spacing:.1em;margin:18px 0 0}
-.hero .desc{max-width:32em;font-size:14px;line-height:2;opacity:.82;margin:18px 0 0}
+.hero h1{font-size:clamp(30px,5vw,58px);line-height:1.5;letter-spacing:.06em;font-weight:700;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero .tagline{font-size:clamp(17px,1.9vw,21px);font-weight:500;letter-spacing:.08em;margin:20px 0 0}
+.hero .desc{font-size:14px;line-height:2.1;opacity:.85;margin:16px 0 0}
 .hero .row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:34px}
-.hero .btn:hover{background:#fff;color:#142033}
+.hero .btn{background:#fff;color:var(--navy);border-color:#fff}
+.hero .btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 .hero .terms{font-size:13px;letter-spacing:.14em;opacity:.9}
 .hero .terms i{display:inline-block;width:24px;height:1px;background:var(--dusk);vertical-align:middle;margin:0 10px}
 </style>
@@ -70,8 +74,8 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
   <video id="heroVideo" muted autoplay playsinline loop preload="metadata" aria-hidden="true"></video>
   <div class="copy">
     <h1>貴方のやる気までは<br>忘れない様に</h1>
-    <p class="tagline">韓国に<wbr>置いてきた<wbr>物、<wbr>日本まで<wbr>お届けします。</p>
-    <p class="desc">ソウルの<wbr>ホテル、<wbr>タクシー、<wbr>地下鉄、<wbr>カフェ。<wbr>韓国人スタッフが<wbr>現地に<wbr>韓国語で<wbr>問い合わせて、<wbr>受け取って、<wbr>日本の<wbr>ご自宅まで<wbr>お送りします。<wbr>やりとりはすべて<wbr>日本語です。</p>
+    <p class="tagline">韓国に置いてきた物、<br class="sp">迎えに行きます。</p>
+    <p class="desc">見つけて、送って、<wbr>あなたの手に戻るまで。<br>その道のりを、<br class="sp">一本の短い映像にして残します。</p>
     <div class="row">
       <a class="btn" href="#form">無料で<wbr>相談する</a>
       <span class="terms">手数料 0円<i></i>送料のみ実費</span>
@@ -81,27 +85,97 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 
 <style>
 .intro{background:var(--paper)}
-.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(40px,7vw,100px);align-items:center}
-.intro p{margin:0 0 1.4em;max-width:30em}
-.quip{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);letter-spacing:.06em}
-.photos{position:relative;aspect-ratio:1/1.05}
-.photos figure{position:absolute;margin:0;overflow:hidden;box-shadow:0 24px 48px -24px rgba(20,32,51,.35)}
-.photos img{display:block;width:100%;height:100%;object-fit:cover}
-.photos .a{left:0;top:0;width:62%;height:78%}
-.photos .b{right:0;bottom:0;width:48%;height:58%;border:8px solid var(--paper)}
-.photos figcaption{position:absolute;left:0;bottom:-30px;font-size:13px;color:var(--mute)}
-@media(max-width:760px){.intro .wrap{grid-template-columns:minmax(0,1fr)}.photos{max-width:480px;width:100%;margin:0 auto 20px}}
+.intro .wrap{max-width:720px}
+.intro p{margin:0 0 1.6em}
+.intro .say{font-size:18px;font-weight:500;color:var(--navy);padding-left:18px;border-left:3px solid var(--navy)}
+.quip{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);letter-spacing:.06em}
 </style>
 <section class="band intro"><div class="wrap">
-  <div>
-    <h2>旅の<wbr>続きを、<wbr>お届けします。</h2>
-    <p>ホテルの<wbr>引き出しに、<wbr>タクシーの<wbr>座席に、<wbr>カフェの<wbr>椅子の<wbr>背に。<wbr>旅先に<wbr>置いてきた<wbr>物には、<wbr>その日の<wbr>景色や<wbr>会話が、<wbr>まだ<wbr>少し残っています。</p>
-    <p>韓国の<wbr>施設への<wbr>問い合わせは、<wbr>ほとんどが<wbr>韓国語の<wbr>電話です。<wbr>旅行者がいちばん<wbr>困るその<wbr>部分を、<wbr>韓国人スタッフが<wbr>引き受けます。</p>
-    <p class="quip">思い出は<wbr>持って<wbr>帰れた。<wbr>買い物したのは、<wbr>置いてきたけど<wbr>(笑)</p>
+  <span class="eyebrow">Hello from Seoul</span>
+  <h2>忘れ物にも、<br>帰り道があります。</h2>
+  <p>帰りの飛行機で、<wbr>ふと気づく<wbr>あの感じ。</p>
+  <p class="say">「あ、<wbr>ホテルの引き出しに<wbr>入れたままだ」</p>
+  <p>大丈夫。<wbr>置いてきた物は、<wbr>たいてい<wbr>ちゃんと<wbr>どこかで<wbr>待っています。<br>
+  足りないのは、<wbr>韓国語で<wbr>電話をかけて、<wbr>受け取りに<wbr>行ってくれる人だけ。</p>
+  <p>それを、<wbr>ソウルに住む<wbr>韓国人の<wbr>わたしが<wbr>やります。<br>
+  そして<wbr>その道のりを、<wbr>旅の続きとして<wbr>撮らせてください。</p>
+  <p class="quip">思い出は持って帰れた。<br class="sp">買い物したのは、<wbr>置いてきたけど(笑)</p>
+</div></section>
+
+<style>
+.story{border-top:1px solid var(--line)}
+.story .chap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,88px);align-items:center;padding:clamp(40px,6vw,72px) 0;border-top:1px solid var(--line)}
+.story .chap:nth-child(even) .frame{order:2}
+.frame{position:relative;aspect-ratio:9/16;max-height:560px;width:min(100%,315px);margin:0 auto;border-radius:18px;overflow:hidden;background:#1d2433 center/cover no-repeat;box-shadow:0 30px 60px -30px rgba(20,32,51,.55)}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,transparent 22%,transparent 62%,rgba(0,0,0,.7) 100%)}
+.frame .rec{position:absolute;z-index:1;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;color:#fff;font:500 12px/1 var(--latin);letter-spacing:.12em}
+.frame .rec b{font-weight:500}.frame .rec b::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#e5534b;margin-right:7px;vertical-align:1px}
+.frame .sub{position:absolute;z-index:1;left:18px;right:18px;bottom:26px;color:#fff;text-align:center;font-size:16px;font-weight:700;line-height:1.7;letter-spacing:.06em;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.frame .note{position:absolute;z-index:1;right:12px;bottom:8px;color:rgba(255,255,255,.55);font-size:10px;letter-spacing:.1em}
+.chap .no{font-family:var(--latin);font-weight:600;font-size:12px;text-transform:uppercase;color:var(--navy);letter-spacing:.2em;margin-bottom:10px}
+.chap h3{font-size:clamp(24px,2.8vw,30px);margin-bottom:6px}
+.chap .en{display:block;color:var(--mute);font-size:16px;margin-bottom:22px}
+.chap p{margin:0 0 1.2em;max-width:26em}
+.chap .who{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--mute);border:1px solid var(--line);padding:4px 12px}
+@media(max-width:760px){.story .chap{grid-template-columns:minmax(0,1fr)}.story .chap:nth-child(even) .frame{order:0}.frame{width:min(78%,300px)}}
+</style>
+<section class="band story" id="story"><div class="wrap">
+  <span class="eyebrow">One lost item, one short film</span>
+  <h2>ひとつの忘れ物に、<br>三つの場面。</h2>
+  <p class="lead">お届けした忘れ物は、<wbr>どれも<wbr>一本の<wbr>ショート動画になります。<br>
+  顔や名前、<wbr>ホテル名は映しません。<wbr>映るのは、<wbr>物と、<wbr>ソウルの景色と、<wbr>戻ってきた<wbr>瞬間だけです。</p>
+  <div class="chaps">
+    <article class="chap">
+      <div class="frame" style="background-image:url('assets/hero-tall.jpg')"><div class="rec"><b>REC</b><span>00:09</span></div><p class="sub">朝いちばん、<br>ホテルのフロントへ。</p><span class="note">イメージ</span></div>
+      <div>
+        <div class="no">Chapter 01</div>
+        <h3>迎えに行く</h3><span class="en">The search</span>
+        <p>電話で<wbr>保管を<wbr>確かめたら、<wbr>地下鉄に乗って<wbr>受け取りに。</p>
+        <p>フロントで<wbr>事情を話して、<wbr>「ありましたよ」と<wbr>奥から<wbr>出てくる<wbr>その瞬間まで、<wbr>ずっと<wbr>カメラを回しています。<wbr>見つかるまでの<wbr>空振りも、<wbr>ちゃんと<wbr>物語の一部です。</p>
+        <span class="who">撮るのは、わたし</span>
+      </div>
+    </article>
+    <article class="chap">
+      <div class="frame" style="background-image:url('assets/photo-castle.jpg')"><div class="rec"><b>REC</b><span>00:31</span></div><p class="sub">ていねいに包んで、<br>郵便局へ。</p><span class="note">イメージ</span></div>
+      <div>
+        <div class="no">Chapter 02</div>
+        <h3>送り出す</h3><span class="en">The send-off</span>
+        <p>ほこりを払って、<wbr>緩衝材で<wbr>くるんで、<wbr>近所の郵便局へ。</p>
+        <p>箱の中には、<wbr>手書きの<wbr>メモを<wbr>一枚だけ<wbr>入れておきます。<br>何が書いてあるかは、<wbr>開けてからの<wbr>お楽しみで。</p>
+        <span class="who">撮るのは、わたし</span>
+      </div>
+    </article>
+    <article class="chap">
+      <div class="frame" style="background-image:url('assets/photo-carousel.jpg')"><div class="rec"><b>REC</b><span>00:52</span></div><p class="sub">おかえり。</p><span class="note">イメージ</span></div>
+      <div>
+        <div class="no">Chapter 03</div>
+        <h3>受け取る</h3><span class="en">The return</span>
+        <p>ここだけは、<wbr>あなたに<wbr>お願いしたい場面です。</p>
+        <p>箱を開けて、<wbr>中身を<wbr>取り出すまでを、<wbr>スマホで<wbr>撮ってもらえたら<wbr>うれしいです。<br>顔は映らなくて<wbr>大丈夫。<wbr>手元だけで、<wbr>十分いい場面になります。</p>
+        <span class="who">撮るのは、あなた</span>
+      </div>
+    </article>
   </div>
-  <div class="photos">
-    <figure class="a"><img src="assets/photo-castle.jpg" alt="青い屋根の塔が並ぶソウルのテーマパークのお城" loading="lazy"></figure>
-    <figure class="b"><img src="assets/photo-carousel.jpg" alt="電球の明かりが灯るメリーゴーラウンド" loading="lazy"></figure>
+</div></section>
+
+<style>
+.films{background:var(--sand)}
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.reel .ep{min-height:210px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);display:flex;flex-direction:column;justify-content:space-between;padding:22px;color:var(--mute)}
+.reel .ep b{font-family:var(--latin);font-weight:600;font-size:13px;text-transform:uppercase;color:var(--navy);letter-spacing:.18em}
+.reel .ep span{font-size:13px;letter-spacing:.08em}
+@media(max-width:700px){.reel{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.reel .ep{padding:14px;min-height:160px}.reel .ep b{font-size:11px;letter-spacing:.12em;white-space:nowrap}.reel .ep span{font-size:11px}}
+</style>
+<section class="band films" id="films"><div class="wrap">
+  <span class="eyebrow">Stories so far</span>
+  <h2>これまでの物語</h2>
+  <p class="lead">公開した物語は、<wbr>ここに<wbr>並べていきます。<br>
+  正直に言うと、<wbr>まだ<wbr>一本もありません!<br>
+  忘れ物から<wbr>繋がる<wbr>大切なご縁を、<wbr>お待ちしております!</p>
+  <div class="reel">
+    <div class="ep"><b>File 001</b><span>あなたの<wbr>忘れ物を<wbr>待っています</span></div>
+    <div class="ep"><b>File 002</b><span>準備中</span></div>
+    <div class="ep"><b>File 003</b><span>準備中</span></div>
   </div>
 </div></section>
 
@@ -118,17 +192,19 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media(max-width:560px){.places{grid-template-columns:minmax(0,1fr)}.place:nth-child(n){padding:26px 0;border-left:0}}
 </style>
 <section class="band" id="places"><div class="wrap">
-  <h2>置き忘れた場所から、<wbr>探しはじめます。</h2>
-  <p class="lead">どこに<wbr>忘れたか、<wbr>はっきり<wbr>覚えていなくても<wbr>大丈夫です。<wbr>手がかりをひとつずつたどります。</p>
+  <span class="eyebrow">Where we search</span>
+  <h2>置き忘れた場所から、<br>探しはじめます。</h2>
+  <p class="lead">どこで忘れたか、<wbr>うろ覚えでも<wbr>大丈夫です。<br>
+  泊まった場所、<wbr>乗った時間、<wbr>使ったカード。<wbr>手がかりを<wbr>ひとつずつ<wbr>たどります。</p>
   <div class="places">
-    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M7 32V8l11-4 11 4v24M4 32h28M14 32v-7h8v7M12 12h3M21 12h3M12 18h3M21 18h3"/></svg><h3>ホテル・<wbr>ゲストハウス</h3><p>フロントに<wbr>保管の<wbr>有無を<wbr>確認し、<wbr>委任状を<wbr>添えて<wbr>受け取りに<wbr>行きます。</p></div>
-    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 24l3-9h20l3 9v6H5zM8 15l2-5h16l2 5M15 7h6"/><circle cx="11" cy="27" r="1.6"/><circle cx="25" cy="27" r="1.6"/></svg><h3>タクシー</h3><p>カード会社や<wbr>タクシー会社、<wbr>配車アプリ経由で<wbr>ドライバーを<wbr>探します。</p></div>
-    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="9" y="4" width="18" height="23" rx="5"/><path d="M9 17h18M12 33l3-6M24 33l-3-6"/><circle cx="14" cy="22" r="1.2"/><circle cx="22" cy="22" r="1.2"/></svg><h3>地下鉄・<wbr>バス</h3><p>路線ごとの<wbr>遺失物センターに<wbr>問い合わせ、<wbr>保管先を<wbr>特定します。</p></div>
-    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M7 14h18v9a7 7 0 0 1-7 7h-4a7 7 0 0 1-7-7zM25 17h2.5a3.5 3.5 0 0 1 0 7H25M13 5c0 2 2 2 2 4M19 5c0 2 2 2 2 4"/></svg><h3>カフェ・<wbr>飲食店</h3><p>お店に<wbr>電話で<wbr>確認。<wbr>ポップアップや<wbr>期間限定店も<wbr>ご相談ください。</p></div>
+    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M7 32V8l11-4 11 4v24M4 32h28M14 32v-7h8v7M12 12h3M21 12h3M12 18h3M21 18h3"/></svg><h3>ホテル・<wbr>ゲストハウス</h3><p>フロントに<wbr>保管を<wbr>確かめて、<wbr>委任状を<wbr>持って<wbr>受け取りに<wbr>行きます。</p></div>
+    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 24l3-9h20l3 9v6H5zM8 15l2-5h16l2 5M15 7h6"/><circle cx="11" cy="27" r="1.6"/><circle cx="25" cy="27" r="1.6"/></svg><h3>タクシー</h3><p>カード会社や<wbr>タクシー会社、<wbr>配車アプリから<wbr>ドライバーを<wbr>探します。</p></div>
+    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="9" y="4" width="18" height="23" rx="5"/><path d="M9 17h18M12 33l3-6M24 33l-3-6"/><circle cx="14" cy="22" r="1.2"/><circle cx="22" cy="22" r="1.2"/></svg><h3>地下鉄・<wbr>バス</h3><p>路線ごとの<wbr>遺失物センターに<wbr>問い合わせて、<wbr>保管先を<wbr>突き止めます。</p></div>
+    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M7 14h18v9a7 7 0 0 1-7 7h-4a7 7 0 0 1-7-7zM25 17h2.5a3.5 3.5 0 0 1 0 7H25M13 5c0 2 2 2 2 4M19 5c0 2 2 2 2 4"/></svg><h3>カフェ・<wbr>飲食店</h3><p>お店に<wbr>電話で<wbr>確認します。<wbr>ポップアップや<wbr>期間限定のお店も<wbr>ご相談ください。</p></div>
     <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M4 31h28M8 31V18M28 31V18M5 18h26L18 7z"/><circle cx="18" cy="24" r="3"/></svg><h3>コンサート・<wbr>イベント会場</h3><p>会場や<wbr>主催側の<wbr>遺失物窓口に<wbr>問い合わせます。</p></div>
-    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M18 4l12 4.5V17c0 8-5.5 12.5-12 15-6.5-2.5-12-7-12-15V8.5z"/><path d="M13 18l4 4 7-8"/></svg><h3>警察に<wbr>届いた物</h3><p>韓国警察の<wbr>遺失物システムで<wbr>照会し、<wbr>受け取りまで<wbr>対応します。</p></div>
+    <div class="place"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M18 4l12 4.5V17c0 8-5.5 12.5-12 15-6.5-2.5-12-7-12-15V8.5z"/><path d="M13 18l4 4 7-8"/></svg><h3>警察に<wbr>届いた物</h3><p>韓国警察の<wbr>遺失物システムで<wbr>照会して、<wbr>受け取りまで<wbr>対応します。</p></div>
   </div>
-  <p class="air">空港で<wbr>忘れた物は、<wbr>空港の<wbr>遺失物センターと<wbr>国際宅配便の<wbr>公式サービスで<wbr>日本へ<wbr>送れる場合があります。<wbr>その場合は<wbr>手順を<wbr>ご案内します<wbr>(ご案内は<wbr>無料です)。</p>
+  <p class="air">空港での<wbr>忘れ物は、<wbr>空港の<wbr>遺失物センターと<wbr>国際宅配便の<wbr>公式サービスで、<wbr>ご自分で<wbr>日本へ<wbr>送れる<wbr>場合があります。<wbr>そのときは<wbr>手順を<wbr>お伝えします<wbr>(もちろん無料です)。</p>
 </div></section>
 
 <style>
@@ -136,8 +212,8 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line)}
 .plan{background:var(--paper);padding:40px 32px 44px;text-align:center}
 .plan .k{font-size:14px;color:var(--mute);letter-spacing:.1em}
-.plan .v{font-family:"Cormorant Garamond","Shippori Mincho",serif;font-weight:400;font-size:clamp(44px,5vw,60px);line-height:1.2;margin:14px 0 18px;white-space:nowrap}
-.plan .v.jp{font-family:"Shippori Mincho",serif;font-size:clamp(30px,3.4vw,40px);margin:24px 0 26px}
+.plan .v{font-family:var(--latin);font-weight:600;font-size:clamp(44px,5vw,58px);line-height:1.2;margin:14px 0 18px;white-space:nowrap;letter-spacing:0}
+.plan .v.jp{font-family:var(--sans);font-weight:700;font-size:clamp(26px,3vw,34px);margin:24px 0 26px;letter-spacing:.04em}
 .plan .v.main{color:var(--gold)}
 .plan p{margin:0 auto;color:var(--mute);font-size:14px;max-width:20em;text-align:left}
 .rules{margin:40px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
@@ -146,38 +222,43 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media(max-width:820px){.plans{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band price" id="price"><div class="wrap">
-  <h2>手数料は、<wbr>いただきません。</h2>
-  <p class="lead">韓国に<wbr>住む個人が<wbr>運営しています。<wbr>忘れ物を<wbr>探して<wbr>届けるまでの<wbr>様子を、<wbr>個人が<wbr>分からない<wbr>形で<wbr>SNSで<wbr>紹介させていただく<wbr>代わりに、<wbr>手数料は<wbr>0円にしています。</p>
+  <span class="eyebrow">Price</span>
+  <h2>手数料は、<br class="sp">いただきません。</h2>
+  <p class="lead">その代わりに、<wbr>あなたの忘れ物の<wbr>物語を<wbr>撮らせてください。<br>
+  それが<wbr>このサービスの<wbr>たったひとつの<wbr>条件で、<wbr>わたしの<wbr>いちばんの<wbr>楽しみです。<br>
+  ソウルに住む<wbr>個人が、<wbr>ひとりで<wbr>やっています。</p>
   <div class="plans">
-    <div class="plan"><div class="k">確認・<wbr>捜索・<wbr>回収・<wbr>梱包</div><div class="v main">¥0</div><p>施設への<wbr>問い合わせ、<wbr>保管場所の<wbr>捜索、<wbr>受け取り、<wbr>梱包、<wbr>写真での<wbr>状況報告まで。<wbr>見つからなかった<wbr>場合も<wbr>費用はかかりません。</p></div>
-    <div class="plan"><div class="k">日本への<wbr>送料</div><div class="v jp">実費</div><p>韓国の<wbr>郵便局の<wbr>EMSなどで<wbr>発送。<wbr>重さ・<wbr>大きさで<wbr>決まるため、<wbr>受け取り後に<wbr>金額を<wbr>お知らせします。</p></div>
-    <div class="plan"><div class="k">ひとつだけ、<wbr>お願い</div><div class="v jp">動画を<wbr>一本</div><p>届いた荷物を<wbr>開ける瞬間を、<wbr>短い動画で<wbr>送っていただけるとうれしいです。<wbr>顔が<wbr>映らなくても<wbr>大丈夫です。</p></div>
+    <div class="plan"><div class="k">探す・<wbr>受け取る・<wbr>包む</div><div class="v main">¥0</div><p>施設への<wbr>問い合わせ、<wbr>捜索、<wbr>受け取り、<wbr>梱包、<wbr>写真での<wbr>報告まで。<wbr>見つからなかった<wbr>ときも、<wbr>費用は<wbr>かかりません。</p></div>
+    <div class="plan"><div class="k">日本への<wbr>送料</div><div class="v jp">実費</div><p>韓国の<wbr>郵便局の<wbr>EMSなどで<wbr>送ります。<wbr>重さと<wbr>大きさで<wbr>決まるので、<wbr>受け取ったあとに<wbr>金額を<wbr>お知らせします。</p></div>
+    <div class="plan"><div class="k">あなたに<wbr>お願いすること</div><div class="v jp">最後の場面を<wbr>一本</div><p>届いた箱を<wbr>開ける瞬間を、<wbr>短い動画で<wbr>送ってもらえたら。<wbr>顔は<wbr>映らなくて<wbr>大丈夫です。</p></div>
   </div>
   <ul class="rules">
-    <li>個人で<wbr>運営しているため、<wbr>ご依頼が<wbr>重なると<wbr>お時間をいただく<wbr>場合があります。<wbr>その際は、<wbr>事前に<wbr>ご連絡します。</li>
-    <li>ソウル市外<wbr>(釜山・<wbr>済州など)は、<wbr>対応できるかを<wbr>ご相談のうえ<wbr>お返事します。</li>
-    <li>送料の<wbr>お支払い方法は、<wbr>金額を<wbr>お知らせする<wbr>際に<wbr>ご案内します。</li>
-    <li>内容品や<wbr>金額によっては、<wbr>日本で<wbr>関税・<wbr>消費税がかかる<wbr>場合があります。</li>
+    <li>ひとりで<wbr>やっているので、<wbr>ご依頼が<wbr>重なると<wbr>お時間を<wbr>いただくことがあります。<wbr>そのときは<wbr>先に<wbr>ご連絡します。</li>
+    <li>ソウル以外<wbr>(釜山・<wbr>済州など)は、<wbr>行けるかどうかを<wbr>確認してから<wbr>お返事します。</li>
+    <li>送料の<wbr>お支払い方法は、<wbr>金額を<wbr>お知らせする<wbr>ときに<wbr>ご案内します。</li>
+    <li>中身や<wbr>金額によっては、<wbr>日本で<wbr>関税・<wbr>消費税が<wbr>かかる場合があります。</li>
   </ul>
 </div></section>
 
 <style>
 .steps{list-style:none;margin:0;padding:0;counter-reset:s;border-top:1px solid var(--line)}
 .steps li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;padding:30px 0;border-bottom:1px solid var(--line)}
-.steps li::before{counter-increment:s;content:counter(s);font-family:"Cormorant Garamond",serif;font-size:44px;line-height:1;color:var(--gold);font-weight:400}
+.steps li::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:var(--latin);font-size:34px;line-height:1.1;color:var(--navy);font-weight:600}
 .steps h3{font-size:19px;margin-bottom:6px}.steps p{margin:0;color:var(--mute);font-size:15px;max-width:38em}
-@media(max-width:560px){.steps li{grid-template-columns:48px minmax(0,1fr);gap:12px}.steps li::before{font-size:34px}}
+.steps .tag{display:inline-block;vertical-align:3px;font-family:var(--latin);font-weight:600;font-size:10px;text-transform:uppercase;color:var(--navy);border:1px solid var(--navy);padding:2px 8px;line-height:1.6;margin-left:12px;letter-spacing:.14em;white-space:nowrap}
+@media(max-width:560px){.steps li{grid-template-columns:48px minmax(0,1fr);gap:12px}.steps li::before{font-size:34px}.steps .tag{display:table;margin:6px 0 0}}
 </style>
 <section class="band" id="flow"><div class="wrap">
+  <span class="eyebrow">Flow</span>
   <h2>お手元に<wbr>届くまで。</h2>
-  <p class="lead">ご連絡は<wbr>メール<wbr>(または<wbr>Instagramの<wbr>DM)で。<wbr>進み具合は、<wbr>そのつど<wbr>お知らせします。</p>
+  <p class="lead">やりとりは、<wbr>すべて日本語で。<wbr>メール<wbr>(または<wbr>InstagramのDM)で、<wbr>進み具合を<wbr>そのつど<wbr>お知らせします。</p>
   <ol class="steps">
-    <li><div><h3>フォームで<wbr>相談<wbr>(無料)</h3><p>どこに、<wbr>いつ、<wbr>何を<wbr>忘れたかを<wbr>教えてください。<wbr>分かる範囲で<wbr>大丈夫です。</p></div></li>
-    <li><div><h3>韓国人スタッフが<wbr>現地に<wbr>確認</h3><p>施設や<wbr>タクシー会社などに<wbr>韓国語で<wbr>問い合わせ、<wbr>保管されているかを<wbr>確かめます。</p></div></li>
-    <li><div><h3>委任状を<wbr>お送りします</h3><p>代わりに<wbr>受け取るための<wbr>委任状の<wbr>書式を<wbr>お渡しします。<wbr>記入して<wbr>写真を<wbr>返信していただくだけです。</p></div></li>
-    <li><div><h3>受け取って、<wbr>写真で<wbr>ご報告</h3><p>回収した物の<wbr>写真を<wbr>お送りし、<wbr>ご本人の<wbr>物かを<wbr>確認していただきます。<wbr>回収の<wbr>様子はこちらで<wbr>撮影します。</p></div></li>
-    <li><div><h3>日本へ<wbr>発送</h3><p>送料を<wbr>お知らせし、<wbr>お支払いの<wbr>確認後に<wbr>発送。<wbr>追跡番号を<wbr>お送りします。</p></div></li>
-    <li><div><h3>届いたら、<wbr>受け取りの<wbr>瞬間を<wbr>一本</h3><p>開封する様子を<wbr>短い動画で<wbr>送っていただけると、<wbr>とても<wbr>助かります。</p></div></li>
+    <li><div><h3>フォームから<wbr>相談<wbr>(無料)</h3><p>いつ、<wbr>どこで、<wbr>何を<wbr>忘れたか。<wbr>分かるところだけで<wbr>大丈夫です。</p></div></li>
+    <li><div><h3>わたしが<wbr>現地に<wbr>確認します<span class="tag">Chapter 01</span></h3><p>施設や<wbr>タクシー会社に<wbr>韓国語で<wbr>問い合わせて、<wbr>保管されているかを<wbr>確かめます。</p></div></li>
+    <li><div><h3>委任状を<wbr>お送りします</h3><p>代わりに<wbr>受け取るための<wbr>書類です。<wbr>書式を<wbr>お送りするので、<wbr>記入して<wbr>写真を<wbr>返信してもらうだけです。</p></div></li>
+    <li><div><h3>受け取って、<wbr>写真で<wbr>ご報告<span class="tag">Chapter 01</span></h3><p>回収した物の<wbr>写真を<wbr>お送りして、<wbr>あなたの物か<wbr>確認してもらいます。</p></div></li>
+    <li><div><h3>包んで、<wbr>日本へ<wbr>発送<span class="tag">Chapter 02</span></h3><p>送料を<wbr>お知らせして、<wbr>お支払いを<wbr>確認したら<wbr>発送します。<wbr>追跡番号も<wbr>お送りします。</p></div></li>
+    <li><div><h3>届いたら、<wbr>最後の場面を<wbr>一本<span class="tag">Chapter 03</span></h3><p>開ける瞬間を<wbr>短い動画で<wbr>送ってもらえたら、<wbr>物語が<wbr>完成します。</p></div></li>
   </ol>
 </div></section>
 
@@ -185,62 +266,71 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .pause{position:relative;min-height:clamp(340px,46vw,560px);display:grid;align-items:center;color:#fff;background:#2a2c2e url("assets/photo-tower-night.jpg") 85% center/cover no-repeat}
 .pause::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,16,28,.88) 0%,rgba(10,16,28,.55) 45%,rgba(10,16,28,.1) 100%)}
 @media(max-width:600px){.pause{background-position:70% center}.pause::before{background:linear-gradient(180deg,rgba(10,16,28,.25),rgba(10,16,28,.75))}.pause{align-items:end;padding-bottom:40px}}
-.pause p{position:relative;margin:0;padding:0 max(6vw,22px);max-width:1180px;width:100%;margin-inline:auto;font-family:"Shippori Mincho",serif;font-size:clamp(20px,2.6vw,28px);letter-spacing:.12em;line-height:1.9}
+.pause p{position:relative;margin:0;padding:0 max(6vw,22px);max-width:1180px;width:100%;margin-inline:auto;font-weight:700;font-size:clamp(20px,2.6vw,28px);letter-spacing:.08em;line-height:1.8}
 .pause .en{display:block;font-size:16px;opacity:.8;margin-top:10px;letter-spacing:.04em}
 </style>
 <section class="pause" aria-label="夜の南山タワーの写真">
-  <p>小さな忘れ物にも、<br>ひとつずつ、<wbr>ていねいに。<span class="en">From a street in Seoul, to your door.</span></p>
+  <p>どんなに小さな忘れ物でも、<br>ちゃんと迎えに行きます。<span class="en">From a street in Seoul, to your door.</span></p>
 </section>
 
 <style>
-.ng{background:var(--navy);color:#ece6da}
-.ng .lead{color:rgba(236,230,218,.7)}
+.ng{background:var(--navy);color:#fff}
+.ng .eyebrow{color:#fff}.ng .eyebrow::before{background:#fff}
+.ng .lead{color:rgba(255,255,255,.7)}
 .nglist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin:0;padding:0;list-style:none}
-.nglist li{padding:22px 0;border-top:1px solid rgba(236,230,218,.16);font-size:14px;color:rgba(236,230,218,.75)}
-.nglist b{display:block;font-family:"Shippori Mincho",serif;font-weight:500;font-size:17px;color:#f3ede2;margin-bottom:4px;letter-spacing:.06em}
+.nglist li{padding:22px 0;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:rgba(255,255,255,.75)}
+.nglist b{display:block;font-weight:700;font-size:16px;color:#ffffff;margin-bottom:4px;letter-spacing:.06em}
 @media(max-width:680px){.nglist{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band ng"><div class="wrap">
+<section class="band ng" id="ng"><div class="wrap">
+  <span class="eyebrow">Notice</span>
   <h2>お預かりできない<wbr>物について</h2>
-  <p class="lead">安全に<wbr>お届けするため、<wbr>次の<wbr>物は<wbr>回収・<wbr>発送を<wbr>お受けしていません。</p>
+  <p class="lead">安全に<wbr>お届けするために、<wbr>次の物は<wbr>回収・<wbr>発送を<wbr>お受けしていません。</p>
   <ul class="nglist">
-    <li><b>パスポート・<wbr>身分証</b>警察や<wbr>大使館・<wbr>領事館での<wbr>手続きが<wbr>必要です。<wbr>窓口と<wbr>手順を<wbr>ご案内します。</li>
-    <li><b>現金・<wbr>金券・<wbr>カード類</b>トラブル防止のため、<wbr>お預かりしていません。</li>
-    <li><b>高級ブランド品・<wbr>貴金属</b>補償の<wbr>範囲を<wbr>超えるため、<wbr>事前に<wbr>ご相談ください。<wbr>お受けできない<wbr>場合があります。</li>
-    <li><b>モバイルバッテリー・<wbr>電池類</b>航空便で<wbr>送れない<wbr>場合があります。<wbr>発送できる<wbr>方法がない<wbr>時は<wbr>お知らせします。</li>
-    <li><b>食品・<wbr>液体・<wbr>化粧品の<wbr>一部</b>国際郵便の<wbr>規定で<wbr>送れない<wbr>物があります。</li>
-    <li><b>武器・<wbr>危険物・<wbr>法律で<wbr>禁止された<wbr>物</b>お受けできません。</li>
+    <li><b>パスポート・<wbr>身分証</b>警察や<wbr>大使館・<wbr>領事館での<wbr>手続きが<wbr>必要です。<wbr>窓口と<wbr>手順を<wbr>お伝えします。</li>
+    <li><b>現金・<wbr>金券・<wbr>カード類</b>トラブルを<wbr>防ぐため、<wbr>お預かりしていません。</li>
+    <li><b>高級ブランド品・<wbr>貴金属</b>補償の<wbr>範囲を<wbr>超えるので、<wbr>先に<wbr>ご相談ください。<wbr>お受けできない<wbr>場合があります。</li>
+    <li><b>モバイルバッテリー・<wbr>電池類</b>航空便で<wbr>送れない<wbr>ことがあります。<wbr>送る方法が<wbr>ないときは<wbr>お知らせします。</li>
+    <li><b>食品・<wbr>液体・<wbr>化粧品の<wbr>一部</b>国際郵便の<wbr>決まりで<wbr>送れない物が<wbr>あります。</li>
+    <li><b>武器・<wbr>危険物・<wbr>法律で<wbr>禁止された物</b>お受けできません。</li>
   </ul>
 </div></section>
 
 <style>
-.faq details{max-width:860px}
-.faq details{border-top:1px solid var(--line)}
+.faq details{max-width:860px;border-top:1px solid var(--line)}
 .faq details:last-of-type{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;font-family:"Shippori Mincho",serif;font-weight:500;font-size:17px;padding:22px 44px 22px 0;list-style:none;position:relative;min-height:44px;letter-spacing:.04em}
+.faq summary{cursor:pointer;font-weight:500;font-size:16px;padding:22px 44px 22px 0;list-style:none;position:relative;min-height:44px;letter-spacing:.04em}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";position:absolute;right:8px;top:50%;width:14px;height:1px;background:var(--gold);box-shadow:0 0 0 0 var(--gold)}
+.faq summary::after{content:"";position:absolute;right:8px;top:50%;width:14px;height:1px;background:var(--gold)}
 .faq summary::before{content:"";position:absolute;right:14.5px;top:calc(50% - 6.5px);width:1px;height:14px;background:var(--gold);transition:transform .3s}
 .faq details[open] summary::before{transform:scaleY(0)}
 .faq p{margin:0 0 24px;color:var(--mute);font-size:15px}
 </style>
 <section class="band faq" id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
   <h2>よくある<wbr>ご質問</h2>
-  <details><summary>帰国してから<wbr>気づきました。<wbr>まだ<wbr>間に合いますか?</summary><p>施設ごとに<wbr>保管期間が<wbr>違います。<wbr>短いところもあるので、<wbr>気づいた<wbr>時点ですぐに<wbr>ご相談ください。<wbr>こちらで<wbr>保管期限も<wbr>確認します。</p></details>
-  <details><summary>本当に<wbr>手数料0円なんですか?</summary><p>はい。<wbr>お客様に<wbr>ご負担いただくのは<wbr>日本への<wbr>送料だけです。<wbr>その代わり、<wbr>探して<wbr>届けるまでの<wbr>様子を<wbr>SNSで<wbr>紹介させてください。</p></details>
-  <details><summary>撮影した動画はどう<wbr>使われますか?</summary><p>韓国忘れ物レスキューの<wbr>SNSで<wbr>紹介します。<wbr>お顔、<wbr>お名前、<wbr>ご住所、<wbr>ホテル名など、<wbr>個人や<wbr>場所が<wbr>分かる情報は<wbr>映さないか、<wbr>ぼかします。<wbr>ご希望の<wbr>方には<wbr>公開前に<wbr>お見せします。</p></details>
-  <details><summary>どこに<wbr>忘れたか、<wbr>はっきり<wbr>覚えていません。</summary><p>大丈夫です。<wbr>泊まった<wbr>ホテル、<wbr>乗ったタクシーの<wbr>時間帯、<wbr>使ったカードなど、<wbr>手がかりになる<wbr>情報をいただければ<wbr>候補を<wbr>順番にあたります。</p></details>
-  <details><summary>どのくらい<wbr>時間がかかりますか?</summary><p>個人で<wbr>運営しているため、<wbr>ご依頼の<wbr>状況によっては<wbr>お時間をいただくことがあります。<wbr>保管期限に<wbr>間に合わなさそうな<wbr>場合など、<wbr>時間がかかりそうな<wbr>時は<wbr>事前に<wbr>ご連絡します。</p></details>
-  <details><summary>自分で<wbr>ホテルに<wbr>連絡してもいいですか?</summary><p>もちろんです。<wbr>すでに<wbr>確認済みなら、<wbr>その内容を<wbr>フォームに<wbr>書いていただけると<wbr>話が<wbr>早く進みます。</p></details>
-  <details><summary>委任状とは<wbr>何ですか?</summary><p>ご本人の<wbr>代わりに<wbr>受け取ることを<wbr>施設に<wbr>示す書類です。<wbr>書式を<wbr>お送りするので、<wbr>記入して<wbr>写真を<wbr>返信していただくだけです。</p></details>
-  <details><summary>発送してから<wbr>届くまでは?</summary><p>配送方法と<wbr>時期によって<wbr>変わります。<wbr>送料を<wbr>お知らせする<wbr>際に、<wbr>あわせて<wbr>目安を<wbr>お伝えします。</p></details>
-  <details><summary>見つからなかったら、<wbr>費用はかかりますか?</summary><p>かかりません。<wbr>送料も、<wbr>発送がなければ<wbr>発生しません。</p></details>
-  <details><summary>ソウル以外でも<wbr>対応できますか?</summary><p>釜山や<wbr>済州などは<wbr>ご相談ください。<wbr>対応できるかどうかを<wbr>確認して<wbr>お返事します。</p></details>
+  <details><summary>帰国してから<wbr>気づきました。<wbr>まだ<wbr>間に合いますか?</summary><p>保管期間は<wbr>施設ごとに<wbr>違って、<wbr>短いところもあります。<wbr>気づいた時点で、<wbr>すぐ<wbr>ご相談ください。<wbr>保管期限も<wbr>こちらで<wbr>確認します。</p></details>
+  <details><summary>本当に<wbr>手数料0円なんですか?</summary><p>本当です。<wbr>ご負担いただくのは<wbr>日本への<wbr>送料だけ。<wbr>その代わり、<wbr>探して<wbr>届けるまでの<wbr>道のりを、<wbr>ショート動画として<wbr>紹介させてください。</p></details>
+  <details><summary>撮った動画は、<wbr>どこで<wbr>公開されますか?</summary><p>韓国忘れ物レスキューの<wbr>SNS<wbr>(InstagramやTikTokなど)で、<wbr>ショート動画として<wbr>公開します。<wbr>顔、<wbr>名前、<wbr>住所、<wbr>ホテル名など、<wbr>あなたや<wbr>場所が<wbr>分かるものは<wbr>映さないか、<wbr>ぼかします。<wbr>公開前に<wbr>見ておきたい方には、<wbr>先に<wbr>お送りします。</p></details>
+  <details><summary>受け取りの<wbr>動画を撮るのは、<wbr>ちょっと<wbr>恥ずかしいです。</summary><p>無理しなくて<wbr>大丈夫です。<wbr>そのときは、<wbr>わたしが撮った<wbr>「迎えに行く」と<wbr>「送り出す」の<wbr>場面だけで<wbr>一本にします。<wbr>ただ、<wbr>手数料0円は<wbr>物語を<wbr>紹介させてもらうことが<wbr>前提なので、<wbr>SNSでの紹介<wbr>そのものは<wbr>ご了承ください。</p></details>
+  <details><summary>どこに<wbr>忘れたか、<wbr>はっきり<wbr>覚えていません。</summary><p>よくあることです。<wbr>泊まったホテル、<wbr>タクシーに<wbr>乗った時間帯、<wbr>使ったカードなど、<wbr>手がかりを<wbr>もらえれば<wbr>候補を<wbr>順番に<wbr>あたります。</p></details>
+  <details><summary>どのくらい<wbr>時間がかかりますか?</summary><p>ひとりで<wbr>やっているので、<wbr>ご依頼の<wbr>状況によっては<wbr>お時間を<wbr>いただきます。<wbr>保管期限に<wbr>間に合わなさそうなときなど、<wbr>時間がかかりそうなら<wbr>先に<wbr>ご連絡します。</p></details>
+  <details><summary>自分で<wbr>ホテルに<wbr>連絡しても<wbr>いいですか?</summary><p>もちろんです。<wbr>もう確認済みなら、<wbr>その内容を<wbr>フォームに<wbr>書いてもらえると<wbr>話が<wbr>早く進みます。</p></details>
+  <details><summary>委任状って<wbr>何ですか?</summary><p>あなたの<wbr>代わりに<wbr>受け取ることを、<wbr>施設に<wbr>示すための<wbr>書類です。<wbr>書式を<wbr>お送りするので、<wbr>記入して<wbr>写真を<wbr>返信してもらうだけです。</p></details>
+  <details><summary>発送してから<wbr>届くまでは?</summary><p>送り方と<wbr>時期によって<wbr>変わります。<wbr>送料を<wbr>お知らせするときに、<wbr>目安も<wbr>あわせて<wbr>お伝えします。</p></details>
+  <details><summary>見つからなかったら、<wbr>費用は<wbr>かかりますか?</summary><p>かかりません。<wbr>発送しなければ、<wbr>送料も<wbr>発生しません。</p></details>
+  <details><summary>ソウル以外でも<wbr>対応できますか?</summary><p>釜山や<wbr>済州などは、<wbr>行けるかどうかを<wbr>確認して<wbr>お返事します。<wbr>まずは<wbr>ご相談ください。</p></details>
 </div></section>
 
 <style>
 .formband{background:var(--sand)}
 .formband form{max-width:760px}
+.tips{max-width:760px;margin:0 0 28px;padding:26px clamp(22px,4vw,36px);border-left:2px solid var(--gold);background:color-mix(in srgb,var(--paper) 60%,transparent)}
+.tips h3{font-size:19px;margin-bottom:10px}
+.tips p{margin:0 0 14px;font-size:15px;color:var(--mute)}
+.tips ul{margin:0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.tips li{position:relative;padding:4px 0 4px 20px}
+.tips li::before{content:"";position:absolute;left:0;top:17px;width:10px;height:1px;background:var(--gold)}
 form{background:var(--paper);padding:clamp(24px,5vw,52px);border:1px solid var(--line)}
 .f{margin-bottom:24px}
 .f label,.f legend{display:block;font-size:14px;font-weight:500;margin-bottom:8px;letter-spacing:.06em}
@@ -256,21 +346,36 @@ fieldset{border:0;padding:0;margin:0 0 24px}
 .radios label{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:400;border:1px solid var(--line);padding:8px 16px;min-height:44px;cursor:pointer;margin:0;letter-spacing:.02em}
 .radios input,.agree input{width:auto;min-height:0;accent-color:var(--gold)}
 .agree{display:flex;gap:12px;align-items:flex-start;font-size:14px;margin:8px 0 18px}
-.agree input{width:20px;height:20px;margin-top:5px}
+.agree input{width:20px;height:20px;margin-top:5px;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .err{color:var(--dusk);font-size:14px;min-height:1.6em;margin:0 0 10px}
-.send{width:100%;background:var(--navy);color:#f3ede2;border-color:var(--navy)}
-.send:hover{background:#1f3050}
+.send{width:100%;background:var(--navy);color:#ffffff;border-color:var(--navy)}
+.send:hover{background:#1f3050}.send[disabled]{opacity:.6;cursor:wait}
 .sub{font-size:12px;color:var(--mute);margin:12px 0 0;text-align:center}
 .done{display:none;text-align:center;padding:12px 0}
 .done h3{font-size:24px;margin-bottom:12px}
 .done p{color:var(--mute);font-size:14px;margin:0 0 8px}
 .done textarea{margin:16px 0 14px;min-height:180px;font-size:14px}
 .done .small{font-size:12px;margin-top:14px}
-form.sent .fields{display:none}form.sent .done{display:block}
+form.sent .fields{display:none}
+form.sent.ok .done.ok,form.sent.mail .done.mail{display:block}
 </style>
 <section class="band formband" id="form"><div class="wrap">
+  <span class="eyebrow">Tell me what you left</span>
   <h2>忘れ物の<wbr>ご相談</h2>
-  <p class="lead">相談は<wbr>無料です。<wbr>内容を<wbr>確認して、<wbr>メールで<wbr>お返事します。<wbr>個人運営のため、<wbr>お返事に<wbr>時間がかかる<wbr>場合があります。</p>
+  <p class="lead">相談は無料です。<wbr>分かるところだけ<wbr>書いてもらえれば<wbr>大丈夫。<br>
+  読んだら、<wbr>メールで<wbr>お返事します。<wbr>ひとりで<wbr>やっているので、<wbr>少し<wbr>お待たせすることがあります。</p>
+  <div class="tips">
+    <h3>手がかりが多いほど、<br class="sp">早く見つかります。</h3>
+    <p>写真や<wbr>くわしい状況を<wbr>教えてもらえるほど、<wbr>探す時間が<wbr>ぐっと<wbr>短くなります。<br>
+    文章で<wbr>説明するのが<wbr>大変なら、<wbr>InstagramのDMで<wbr>写真を<wbr>送ってもらったり、<wbr>通話で<wbr>直接<wbr>話してもらっても<wbr>大丈夫です。</p>
+    <ul>
+      <li>忘れ物の写真<wbr>(同じ商品の<wbr>写真でもOK)</li>
+      <li>ホテルの<wbr>予約確認メール、<wbr>部屋番号</li>
+      <li>タクシーの<wbr>領収書や<wbr>カード明細、<wbr>配車アプリの<wbr>履歴</li>
+      <li>最後に<wbr>見た<wbr>時間と<wbr>場所</li>
+    </ul>
+  </div>
   <form id="req" novalidate>
     <div class="fields">
       <div class="row">
@@ -284,26 +389,29 @@ form.sent .fields{display:none}form.sent .done{display:block}
         <div class="f"><label for="date">忘れた日<span class="req">必須</span></label><input id="date" name="date" type="date" required></div>
         <div class="f"><label for="pref">お届け先<wbr>(都道府県)<span class="req">必須</span></label><input id="pref" name="pref" autocomplete="address-level1" placeholder="東京都" required></div>
       </div>
-      <div class="f"><label for="item">忘れた物と<wbr>特徴<span class="req">必須</span><span class="hint">色・<wbr>大きさ・<wbr>ブランド・<wbr>中身など。<wbr>写真は<wbr>お返事の<wbr>メールで<wbr>送っていただけます。</span></label><textarea id="item" name="item" required></textarea></div>
-      <fieldset class="f"><legend>施設にはもう<wbr>問い合わせましたか?</legend>
+      <div class="f"><label for="item">忘れた物と<wbr>特徴<span class="req">必須</span><span class="hint">色・<wbr>大きさ・<wbr>ブランド・<wbr>中身など。<wbr>写真は、<wbr>お返事のメールで<wbr>送ってもらえます。</span></label><textarea id="item" name="item" required></textarea></div>
+      <div class="f"><label for="story">その忘れ物に<wbr>まつわる話<span class="hint">任意です。<wbr>旅の思い出や、<wbr>なぜ大事なのか。<wbr>動画づくりの<wbr>参考にさせてください。</span></label><textarea id="story" name="story"></textarea></div>
+      <fieldset class="f"><legend>施設には<wbr>もう<wbr>問い合わせましたか?</legend>
         <div class="radios"><label><input type="radio" name="asked" value="保管を確認済み">保管を<wbr>確認済み</label><label><input type="radio" name="asked" value="問い合わせたが不明">問い合わせたが<wbr>不明</label><label><input type="radio" name="asked" value="まだ" checked>まだ</label></div></fieldset>
       <div class="f"><label for="memo">その他・<wbr>急ぎの<wbr>事情<span class="hint">保管期限が<wbr>分かっていれば<wbr>教えてください</span></label><textarea id="memo" name="memo"></textarea></div>
-      <div class="f"><label for="line">Instagramの<wbr>ID<wbr>(任意)<span class="hint">Instagramの<wbr>DMでのやりとりを<wbr>ご希望の<wbr>方のみ</span></label><input id="line" name="line" placeholder="@"></div>
-      <fieldset class="f"><legend>受け取りの<wbr>瞬間の<wbr>動画、<wbr>お願いできますか?</legend>
+      <div class="f"><label for="insta">Instagramの<wbr>ID<wbr>(任意)<span class="hint">DMや<wbr>通話で<wbr>やりとりしたい方は<wbr>書いてください。<wbr>こちらから<wbr>ご連絡します。</span></label><input id="insta" name="insta" placeholder="@"></div>
+      <fieldset class="f"><legend>最後の場面<wbr>(受け取りの動画)、<wbr>お願いできますか?</legend>
         <div class="radios"><label><input type="radio" name="video" value="撮れる" checked>撮れます</label><label><input type="radio" name="video" value="顔なしなら">顔なしなら</label><label><input type="radio" name="video" value="難しい">難しいです</label></div></fieldset>
+      <div class="hp" aria-hidden="true"><label for="website">website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
       <label class="agree"><input type="checkbox" id="ok" name="ok">「お預かりできない<wbr>物」を<wbr>確認しました。</label>
-      <label class="agree"><input type="checkbox" id="ok2" name="ok2">回収の<wbr>様子を、<wbr>個人が<wbr>分からない<wbr>形で<wbr>SNSで<wbr>紹介することに<wbr>同意します。</label>
+      <label class="agree"><input type="checkbox" id="ok2" name="ok2">回収から<wbr>お届けまでの<wbr>様子を、<wbr>個人が<wbr>分からない形で<wbr>SNSで<wbr>紹介することに<wbr>同意します。</label>
       <p class="err" id="err" role="alert"></p>
-      <button class="btn send" type="submit" id="send">メールで<wbr>相談する</button>
-      <p class="sub">ボタンを<wbr>押すと、<wbr>入力内容が<wbr>入ったメールが<wbr>開きます。<wbr>そのまま<wbr>送信してください。</p>
+      <button class="btn send" type="submit" id="send">この内容で<wbr>相談する</button>
+      <p class="sub" id="sendnote">ボタンを押すと、<wbr>入力内容が<wbr>入ったメールが<wbr>開きます。<wbr>そのまま<wbr>送信してください。</p>
     </div>
-    <div class="done" role="status"><h3>あと<wbr>一歩です</h3><p>開いたメールを、<wbr>そのまま<wbr>送信してください。</p><p>メールが<wbr>開かない<wbr>場合は、<wbr>下の<wbr>内容を<wbr>コピーして<br><b class="addr"></b> まで<wbr>お送りください。</p><textarea id="copytext" readonly></textarea><button class="btn" type="button" id="copy">内容を<wbr>コピー</button><p class="small">迷惑メールフォルダに<wbr>お返事が<wbr>入ることがあるので、<wbr>あわせて<wbr>ご確認ください。</p></div>
+    <div class="done ok" role="status"><h3>受け付けました</h3><p>ありがとうございます。<wbr>読んだら、<wbr>メールで<wbr>お返事しますね。</p><p class="small">確認のメールが<wbr>届かないときは、<wbr>迷惑メールフォルダも<wbr>のぞいてみてください。</p></div>
+    <div class="done mail" role="status"><h3>あと<wbr>一歩です</h3><p>開いたメールを、<wbr>そのまま<wbr>送信してください。</p><p>メールが<wbr>開かないときは、<wbr>下の内容を<wbr>コピーして<br><b class="addr"></b> まで<wbr>送ってください。</p><textarea id="copytext" readonly></textarea><button class="btn" type="button" id="copy">内容を<wbr>コピー</button><p class="small">お返事が<wbr>迷惑メールフォルダに<wbr>入ることがあるので、<wbr>あわせて<wbr>見てみてください。</p></div>
   </form>
 </div></section>
 
 <style>
-footer{background:#1d1c1a;color:#cfc8ba;padding:56px max(6vw,20px) 48px;font-size:13px;text-align:center}
-footer .en{display:block;font-size:22px;color:#f3ede2;margin-bottom:6px}
+footer{background:#071a38;color:#c6cfdc;padding:56px max(6vw,20px) 48px;font-size:13px;text-align:center}
+footer .en{display:block;font-size:14px;text-transform:uppercase;letter-spacing:.24em;color:#ffffff;margin-bottom:6px}
 footer p{margin:6px 0}
 </style>
 <footer>
@@ -317,6 +425,8 @@ footer p{margin:6px 0}
   /* ヒーロー映像:ファイルを差し替える時はここを書き換える。読み込めない時は夜空色のグラデーションのまま */
   const HERO = { wide: 'assets/hero-wide.mp4', tall: 'assets/hero-tall.mp4', posterWide: 'assets/hero-wide.jpg', posterTall: 'assets/hero-tall.jpg' };
   const MAIL = 'jipark4861@gmail.com';
+  /* 相談フォームの送り先(Google Apps Script のウェブアプリURL)。空のままならメールソフトが開く方式になる */
+  const ENDPOINT = '';
 
   const media = document.getElementById('heroMedia');
   const video = document.getElementById('heroVideo');
@@ -343,29 +453,50 @@ footer p{margin:6px 0}
   new IntersectionObserver(([e]) => top.classList.toggle('solid', !e.isIntersecting), { rootMargin: '-70px 0px 0px 0px' }).observe(hero);
 
   document.querySelectorAll('.addr').forEach(el => el.textContent = MAIL);
-  const LABELS = [['name','お名前'],['email','メール'],['kind','場所の種類'],['place','場所の名前・住所'],['date','忘れた日'],['pref','お届け先'],['item','忘れた物と特徴'],['asked','施設への問い合わせ'],['video','受け取り動画'],['memo','その他'],['line','Instagram']];
+  if (ENDPOINT) document.getElementById('sendnote').textContent = '送信すると、確認のメールが自動で届きます。';
+
+  const LABELS = [['name','お名前'],['email','メール'],['kind','場所の種類'],['place','場所の名前・住所'],['date','忘れた日'],['pref','お届け先'],['item','忘れた物と特徴'],['story','まつわる話'],['asked','施設への問い合わせ'],['video','受け取り動画'],['memo','その他'],['insta','Instagram']];
   const form = document.getElementById('req');
   const err = document.getElementById('err');
+  const btn = document.getElementById('send');
   const KEY = 'wasuremono-draft';
-  const ids = ['name','email','kind','place','date','pref','item','memo','line'];
+  const ids = ['name','email','kind','place','date','pref','item','story','memo','insta'];
   try { const d = JSON.parse(localStorage.getItem(KEY) || '{}'); ids.forEach(k => { if (d[k]) form.elements[k].value = d[k]; }); } catch (e) {}
   form.addEventListener('input', () => {
     try { const d = {}; ids.forEach(k => d[k] = form.elements[k].value); localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
   });
-  form.addEventListener('submit', (ev) => {
+
+  const viaMail = (text, subject) => {
+    document.getElementById('copytext').value = text;
+    form.classList.add('sent', 'mail');
+    form.scrollIntoView({ block: 'center' });
+    location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+  };
+
+  form.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     err.textContent = '';
+    if (form.elements.website.value) return;
     const miss = [...form.querySelectorAll('[required]')].filter(el => !el.value.trim());
     if (miss.length) { err.textContent = '必須の項目が空いています。'; miss[0].focus(); return; }
     if (!form.elements.email.checkValidity()) { err.textContent = 'メールアドレスの形をご確認ください。'; form.elements.email.focus(); return; }
     if (!document.getElementById('ok').checked) { err.textContent = '「お預かりできない物」の確認にチェックしてください。'; return; }
     if (!document.getElementById('ok2').checked) { err.textContent = 'SNSでの紹介への同意にチェックしてください。'; return; }
-    const text = LABELS.map(([k, l]) => '【' + l + '】' + ((form.elements[k].value || '').trim() || '-')).join('\n') + '\n【確認】お預かりできない物を確認済み/SNS紹介に同意';
-    const subject = '忘れ物の相談:' + form.elements.kind.value + '(' + form.elements.name.value.trim() + ')';
-    document.getElementById('copytext').value = text;
-    form.classList.add('sent');
-    form.scrollIntoView({ block: 'center' });
-    location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+    const val = k => (form.elements[k].value || '').trim();
+    const text = LABELS.map(([k, l]) => '【' + l + '】' + (val(k) || '-')).join('\n') + '\n【確認】お預かりできない物を確認済み/SNS紹介に同意';
+    const subject = '忘れ物の相談:' + val('kind') + '(' + val('name') + ')';
+    if (!ENDPOINT) { viaMail(text, subject); return; }
+    btn.disabled = true; btn.textContent = '送信しています…';
+    try {
+      const body = new URLSearchParams();
+      LABELS.forEach(([k]) => body.append(k, val(k)));
+      await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body });
+      form.classList.add('sent', 'ok');
+      form.scrollIntoView({ block: 'center' });
+      try { localStorage.removeItem(KEY); } catch (e) {}
+    } catch (e) {
+      viaMail(text, subject);
+    }
   });
   document.getElementById('copy').addEventListener('click', async (ev) => {
     const t = document.getElementById('copytext');
