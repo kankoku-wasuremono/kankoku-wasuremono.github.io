@@ -426,7 +426,7 @@ footer p{margin:6px 0}
   const HERO = { wide: 'assets/hero-wide.mp4', tall: 'assets/hero-tall.mp4', posterWide: 'assets/hero-wide.jpg', posterTall: 'assets/hero-tall.jpg' };
   const MAIL = 'jipark4861@gmail.com';
   /* 相談フォームの送り先(Google Apps Script のウェブアプリURL)。空のままならメールソフトが開く方式になる */
-  const ENDPOINT = '';
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzAxsSSg5OlGAsmBYPLqC3zC1pH0-UkjwF49v1vVSjy-A_22-XtzLeDX9yM5_yu9b9d1w/exec';
 
   const media = document.getElementById('heroMedia');
   const video = document.getElementById('heroVideo');
@@ -461,9 +461,11 @@ footer p{margin:6px 0}
   const btn = document.getElementById('send');
   const KEY = 'wasuremono-draft';
   const ids = ['name','email','kind','place','date','pref','item','story','memo','insta'];
-  try { const d = JSON.parse(localStorage.getItem(KEY) || '{}'); ids.forEach(k => { if (d[k]) form.elements[k].value = d[k]; }); } catch (e) {}
+  /* form.elements['item'] は組み込みの item() メソッドを返してしまうので、必ず namedItem で取る */
+  const field = k => form.elements.namedItem(k);
+  try { const d = JSON.parse(localStorage.getItem(KEY) || '{}'); ids.forEach(k => { if (d[k]) field(k).value = d[k]; }); } catch (e) {}
   form.addEventListener('input', () => {
-    try { const d = {}; ids.forEach(k => d[k] = form.elements[k].value); localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
+    try { const d = {}; ids.forEach(k => d[k] = field(k).value); localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
   });
 
   const viaMail = (text, subject) => {
@@ -482,7 +484,7 @@ footer p{margin:6px 0}
     if (!form.elements.email.checkValidity()) { err.textContent = 'メールアドレスの形をご確認ください。'; form.elements.email.focus(); return; }
     if (!document.getElementById('ok').checked) { err.textContent = '「お預かりできない物」の確認にチェックしてください。'; return; }
     if (!document.getElementById('ok2').checked) { err.textContent = 'SNSでの紹介への同意にチェックしてください。'; return; }
-    const val = k => (form.elements[k].value || '').trim();
+    const val = k => (field(k).value || '').trim();
     const text = LABELS.map(([k, l]) => '【' + l + '】' + (val(k) || '-')).join('\n') + '\n【確認】お預かりできない物を確認済み/SNS紹介に同意';
     const subject = '忘れ物の相談:' + val('kind') + '(' + val('name') + ')';
     if (!ENDPOINT) { viaMail(text, subject); return; }
