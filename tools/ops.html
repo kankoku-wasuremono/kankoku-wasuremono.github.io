@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>운영 도구|韓国忘れ物レスキュー</title>
+<link rel="stylesheet" href="../assets/guide.css?v=3">
+<style>
+/* 운영자 전용. 사이트 어디에도 링크하지 않음. 입력값은 이 기기(localStorage)에만 저장되고 어디로도 전송되지 않음 */
+body{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",var(--sans)}
+main{max-width:820px}
+h1{font-size:24px;margin-bottom:8px}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;background:#fff;padding:10px 0;border-bottom:1px solid var(--line);margin:0 0 20px}
+.tabs button{flex:none;font:inherit;font-size:14px;padding:8px 14px;border:1px solid var(--line);background:#fff;cursor:pointer;min-height:42px}
+.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pane{display:none}.pane.on{display:block}
+.f{margin-bottom:12px}
+.f label{display:block;font-size:13px;font-weight:600;margin-bottom:4px}
+.f .hint{font-weight:400;color:var(--mute)}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #c9cfd8;border-radius:2px;padding:9px 11px;min-height:44px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{border:1px solid var(--line);margin:0 0 14px}
+.card .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;background:var(--sand);font-weight:700;font-size:15px}
+.card .hd small{display:block;font-weight:400;color:var(--mute);font-size:12px}
+.card pre{margin:0;padding:14px;white-space:pre-wrap;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;font-size:15px;line-height:1.85;word-break:normal;overflow-wrap:anywhere}
+.cp{flex:none;font:inherit;font-size:13px;font-weight:700;color:#fff;background:var(--navy);border:0;padding:8px 14px;min-height:40px;cursor:pointer}
+.cp.done{background:#1f7a3a}
+.tip{font-size:13px;color:var(--mute);margin:0 0 14px}
+.warn{font-size:13px;color:var(--dusk)}
+.reset{font:inherit;font-size:13px;color:var(--dusk);background:#fff;border:1px solid var(--dusk);padding:8px 12px;cursor:pointer;min-height:40px}
+</style>
+</head>
+<body>
+<main>
+  <h1>운영 도구</h1>
+  <p class="tip">케이스 정보를 한 번 넣으면, 단계별 일본어 답장·위임장 링크·릴스 캡션에 자동으로 들어갑니다. 입력값은 이 기기 브라우저에만 저장돼요. 이 페이지는 검색에 안 나오고 사이트에도 링크가 없어요(주소는 남에게 공유하지 마세요).</p>
+
+  <nav class="tabs" id="tabs">
+    <button data-p="case" class="on">① 케이스</button>
+    <button data-p="reply">② DM 답장</button>
+    <button data-p="quick">③ 인스타 설정</button>
+    <button data-p="reel">④ 릴스 캡션</button>
+  </nav>
+
+  <section class="pane on" id="case">
+    <div class="grid">
+      <div class="f"><label for="c_name">고객 이름 <span class="hint">(様 앞에 들어감, 예: 田中)</span></label><input id="c_name"></div>
+      <div class="f"><label for="c_item">물건 <span class="hint">(일본어, 예: 黒の財布)</span></label><input id="c_item"></div>
+      <div class="f"><label for="c_place">장소 <span class="hint">(일본어, 예: 明洞のホテル)</span></label><input id="c_place"></div>
+      <div class="f"><label for="c_date">잃어버린 날</label><input id="c_date" type="date"></div>
+      <div class="f"><label for="c_deadline">보관 기한 <span class="hint">(일본어로, 예: 12月20日)</span></label><input id="c_deadline"></div>
+      <div class="f"><label for="c_pref">배송지 도도부현 <span class="hint">(예: 大阪府)</span></label><input id="c_pref"></div>
+      <div class="f"><label for="c_fee">송료 <span class="hint">(예: 3,200円 / 42,000ウォン)</span></label><input id="c_fee"></div>
+      <div class="f"><label for="c_method">배송 방법</label><input id="c_method" placeholder="EMS"></div>
+      <div class="f"><label for="c_pay">결제 방법 <span class="hint">(일본어, 예: PayPal)</span></label><input id="c_pay"></div>
+      <div class="f"><label for="c_track">송장 번호</label><input id="c_track"></div>
+      <div class="f"><label for="c_url">공개한 영상 URL</label><input id="c_url" inputmode="url"></div>
+      <div class="f"><label for="c_no">File 번호 <span class="hint">(예: 001)</span></label><input id="c_no" inputmode="numeric"></div>
+    </div>
+    <div class="f"><label for="c_agent">내 이름 (위임장 대리인) <span class="hint">— 위임장에 들어갈 본명. 한 번만 넣으면 계속 기억함</span></label><input id="c_agent" placeholder="예: 홍길동 (HONG GILDONG)"></div>
+    <div class="card"><div class="hd"><span>위임장 링크 <small>고객이 열면 물건·장소·날짜·대리인이 미리 채워져 있음</small></span><button class="cp" data-copy="innlink">복사</button></div><pre id="innlink"></pre></div>
+    <button class="reset" type="button" id="reset">이 케이스 지우고 새로 시작 (내 이름은 유지)</button>
+  </section>
+
+  <section class="pane" id="reply">
+    <p class="tip">위 케이스 정보가 자동으로 들어갑니다. 비어 있는 칸은 ○○로 표시되니, 복사 후 고쳐서 보내세요.</p>
+    <div id="replies"></div>
+  </section>
+
+  <section class="pane" id="quick">
+    <p class="tip"><b>저장된 답장(빠른 답장)</b>: 인스타 앱 → 설정 → 비즈니스(또는 크리에이터) 도구 → 저장된 답장 → 새로 만들기. 단축어를 DM 창에 치면 문장이 바로 나와요. 프로페셔널 계정(무료)으로 전환해야 보입니다.</p>
+    <div id="quicks"></div>
+    <p class="tip" style="margin-top:24px"><b>자주 묻는 질문(FAQ)</b>: 설정 → 비즈니스 도구 → 자주 묻는 질문. 처음 DM 창을 연 사람에게 질문 버튼이 뜨고, 누르면 답이 자동으로 나갑니다(최대 4개).</p>
+    <div id="faqs"></div>
+  </section>
+
+  <section class="pane" id="reel">
+    <div id="reels"></div>
+  </section>
+</main>
+
+<script>
+{
+  const SITE = 'https://kankoku-wasuremono.github.io/';
+  const KEYS = ['name','item','place','date','deadline','pref','fee','method','pay','track','url','no','agent'];
+  const $ = id => document.getElementById(id);
+  const STORE = 'wasuremono-ops';
+  const load = () => { try { return JSON.parse(localStorage.getItem(STORE) || '{}'); } catch (e) { return {}; } };
+  const save = () => { const d = {}; KEYS.forEach(k => d[k] = $('c_' + k).value); try { localStorage.setItem(STORE, JSON.stringify(d)); } catch (e) {} };
+  const init = load(); KEYS.forEach(k => { if (init[k]) $('c_' + k).value = init[k]; });
+
+  const v = k => $('c_' + k).value.trim();
+  const or = (k, ph) => v(k) || ph || '○○';
+  const nm = () => (v('name') ? v('name') + '様\n' : '');
+  const jdate = () => { const d = v('date'); if (!d) return ''; const [, m, dd] = d.split('-').map(Number); return m + '月' + dd + '日'; };
+  const innLink = () => {
+    const q = new URLSearchParams();
+    if (v('agent')) q.set('a', v('agent')); if (v('item')) q.set('i', v('item')); if (v('place')) q.set('p', v('place')); if (v('date')) q.set('d', v('date'));
+    return SITE + 'tools/inin.html' + (q.toString() ? '?' + q : '');
+  };
+  const TAGS = '#韓国忘れ物レスキュー #韓国旅行 #ソウル旅行 #韓国 #ソウル #忘れ物 #韓国旅行の思い出 #海外旅行';
+
+  /* 단계별 답장. [제목, 언제, 본문] */
+  const REPLIES = () => [
+    ['1. 첫 답장 (접수)', '문의가 오면 바로', nm() +
+`ご連絡ありがとうございます!韓国忘れ物レスキューです。
+${or('place')}の${or('item')}の件、承知しました。
+
+これから韓国語で問い合わせて、保管されているか確認してみます。
+分かったら、またご連絡しますね。
+
+忘れ物の写真(同じ商品の写真でも大丈夫です)があれば、送っていただけると探しやすくなります。`],
+    ['2. 추가 정보 요청', '정보가 부족할 때', nm() +
+`確認を進めるために、分かる範囲で教えていただけますか。
+
+・忘れた場所(ホテル名・お店の名前など)
+・忘れた日と、だいたいの時間
+・忘れた物の特徴(色・ブランド・中身など)
+・ホテルなら、予約者のお名前と部屋番号
+・タクシーなら、領収書やカード明細、配車アプリの履歴
+
+全部そろっていなくても大丈夫です。`],
+    ['3. 보관 확인됨', '시설에 있다고 확인됐을 때', nm() +
+`${or('place')}に確認したところ、${or('item')}が保管されていました!
+` + (v('deadline') ? `保管期限は${v('deadline')}までとのことです。
+` : '') + `
+このあとの進め方を選んでいただけますか。
+
+1. 代わりに受け取って、日本へ発送する
+ (手数料0円、送料のみ実費)
+2. ご自身で施設とやりとりする
+ (連絡先などをお伝えします)
+
+1の場合は、受け取りから発送までの様子をショート動画にして、SNSで紹介させていただくことが条件です。お顔やお名前、住所などは出しません。`],
+    ['4. 못 찾음', '시설에 없을 때', nm() +
+`${or('place')}に確認しましたが、今のところ${or('item')}は届いていないそうです。
+
+後から届くこともあるので、何日かあけて、もう一度問い合わせてみますね。
+ほかに心当たりの場所があれば、教えてください。
+
+もちろん、費用はかかりません。`],
+    ['5. 위임장 요청', '대리 수령 진행이 정해졌을 때', nm() +
+`受け取りのために、委任状が必要です。
+
+下のリンクを開いて、入力と指での署名をしていただくと、委任状の画像ができあがります。
+その画像を、このDM(またはメール)で送ってください。印刷は不要です。
+
+${innLink()}` + (v('agent') ? '' : '\n\n(※운영 도구 ① 케이스에 내 이름을 넣으면 대리인 칸이 미리 채워진 링크가 됩니다)')],
+    ['6. 수령 완료', '물건을 받아 왔을 때 (사진과 함께)', nm() +
+`${or('item')}、無事に受け取りました!
+
+写真を送りますので、ご自身の物で間違いないか確認していただけますか。
+あわせて、お届け先のご住所・お名前・電話番号を教えてください(発送の伝票に必要です)。`],
+    ['7. 송료 안내', '무게를 잰 뒤', nm() +
+`重さと大きさを測ったところ、日本への送料は${or('fee')}です(${v('method') || 'EMS'})。
+お支払いは${or('pay')}でお願いします。
+
+お支払いを確認したら、すぐに発送します。
+※中身や金額によっては、日本で関税・消費税がかかる場合があります。`],
+    ['8. 발송 완료', '우체국에서 보낸 뒤', nm() +
+`本日、${or('item')}を発送しました!
+
+追跡番号:${or('track')}
+日本郵便の「郵便追跡サービス」に、この番号を入れると配達状況を確認できます。
+
+届くまで、もう少しだけお待ちください。`],
+    ['9. 도착 확인 + 개봉 영상(선택)', '도착 예정일쯤', nm() +
+`${or('item')}は、無事に届きましたか?
+
+もしよければ、箱を開けるところを手元だけで撮って送っていただけると、とてもうれしいです。
+もちろん、撮らなくても大丈夫です。`],
+    ['10. 영상 공개 + 감사', '릴스를 올린 뒤', nm() +
+`${or('item')}の物語を公開しました。
+${or('url', '(動画のURL)')}
+
+今回はご相談いただき、本当にありがとうございました。
+また韓国に来るときは、忘れ物にお気をつけて(笑)`],
+    ['답장이 늦었을 때', '앞에 붙여서', `お返事が遅くなってしまい、すみません。本業の合間に対応しているため、お時間をいただいてしまいました。`],
+    ['보낼 수 없는 물건일 때', '배터리·여권·현금 등', nm() +
+`申し訳ないのですが、${or('item')}は、国際郵便の決まりで日本へ送ることができません。
+
+代わりにできる方法(施設にそのまま保管をお願いする、窓口や手続きをご案内する、など)を、一緒に考えさせてください。`],
+  ];
+
+  const QUICK = [
+    ['uketsuke', '첫 답장 (이름 없이)', `ご連絡ありがとうございます!韓国忘れ物レスキューです。
+忘れた場所・日にち・忘れた物を、分かる範囲で教えていただけますか。写真があれば、それも送ってください。
+確認だけのご相談も無料です。`],
+    ['jouhou', '추가 정보 요청', `確認のために、分かる範囲で教えてください。
+・忘れた場所(ホテル名・お店の名前など)
+・忘れた日と、だいたいの時間
+・忘れた物の特徴(色・ブランド・中身など)
+全部そろっていなくても大丈夫です。`],
+    ['ryoukin', '요금 질문', `手数料は0円で、日本への送料だけ実費でいただいています。
+確認だけで終わった場合や、見つからなかった場合は、費用はかかりません。`],
+    ['douga', '영상 질문', `動画に映るのは、主にわたしが忘れ物を受け取りに行って、送り出すまでの様子です。
+お顔や声、お名前、住所などは出しません。届いた箱を開ける動画は任意です。
+確認だけのご相談は、動画にはしません。`],
+    ['osoku', '늦은 답장', `お返事が遅くなってしまい、すみません。本業の合間に対応しているため、お時間をいただいてしまいました。`],
+  ];
+  const FAQ = [
+    ['確認だけでも相談できますか?', `はい、大歓迎です。ホテルやお店、タクシー会社に忘れ物が届いているか、韓国語で問い合わせて結果をお知らせします。費用はかかりません。`],
+    ['料金はかかりますか?', `手数料は0円です。受け取り・発送までご依頼いただく場合も、日本への送料(実費)だけです。`],
+    ['日本語で大丈夫ですか?', `はい、やりとりはすべて日本語です。忘れた場所・日にち・忘れた物を、分かる範囲で送ってください。`],
+    ['動画に出ないといけませんか?', `出なくて大丈夫です。映るのは、主にわたしが受け取りに行って送り出すまでの様子です。お顔やお名前、住所は出しません。`],
+  ];
+
+  const REELS = () => [
+    ['소개 릴스 (지금 올릴 첫 영상)', '고정(핀)해 두는 걸 추천',
+`韓国旅行で、何か忘れてきませんでしたか?
+
+ソウルに住む韓国人が、ホテルやお店への問い合わせから、受け取り、日本への発送までお手伝いします。
+
+手数料は0円、送料だけ実費。
+「届いているか確認するだけ」のご相談も大歓迎です。
+
+忘れ物が持ち主のもとへ帰るまでの道のりを、ここで少しずつ残していきます。
+忘れ物に、忘れられない思い出を添えて。
+
+ご相談はDMか、プロフィールのリンクから。
+
+${TAGS}`],
+    ['케이스 릴스', '케이스 정보의 File 번호·물건·장소·배송지 사용',
+`File ${or('no', '001')}|${or('place')}に置いてきた${or('item')}
+
+ソウルから、${or('pref', '日本')}まで。
+迎えに行って、包んで、送り出しました。
+
+忘れ物に、忘れられない思い出を添えて。
+
+※ご本人の了承をいただいて公開しています。
+韓国に忘れ物をしてしまった方は、DMかプロフィールのリンクからご相談ください。
+
+${TAGS}`],
+    ['케이스 촬영 체크리스트', '찍을 때 보는 용 (복사할 필요 없음)',
+`[Scene 1 迎えに行く]
+・출발(지하철/거리) 짧게 2~3컷
+・시설 외관 — 간판·호텔명이 읽히면 안 됨 (먼 거리/흐림)
+・내부 촬영은 직원에게 먼저 허락받기, 직원 얼굴 X
+・물건을 받아 드는 손
+
+[Scene 2 送り出す]
+・물건 정리·포장 (손만)
+・손편지 한 장 넣는 장면 (내용은 안 보이게)
+・우체국 가는 길, 접수 창구 (송장·주소는 절대 안 보이게)
+
+[Scene 3 受け取る]
+・고객이 보내준 개봉 영상이 있으면 사용 (없으면 생략)
+
+[공개 전 확인]
+・이름/주소/송장번호/카드/신분증이 한 프레임이라도 안 나오는지
+・시설 이름이 특정되지 않는지`],
+  ];
+
+  const card = (t, sub, body, id) => '<div class="card"><div class="hd"><span>' + t + '<small>' + sub + '</small></span><button class="cp" data-copy="' + id + '">복사</button></div><pre id="' + id + '"></pre></div>';
+  const fillPane = (el, list, pre) => {
+    el.innerHTML = list.map((x, i) => card(x[0], x[1], '', pre + i)).join('');
+    list.forEach((x, i) => { $(pre + i).textContent = x[2]; });
+  };
+  const render = () => {
+    $('innlink').textContent = innLink();
+    fillPane($('replies'), REPLIES(), 'r');
+    fillPane($('reels'), REELS(), 'v');
+  };
+  fillPane($('quicks'), QUICK.map(([k, t, b]) => ['단축어: ' + k, t, b]), 'q');
+  fillPane($('faqs'), FAQ.map(([q, a]) => [q, '질문(위) / 답(복사)', a]), 'f');
+  render();
+
+  document.addEventListener('input', e => { if (e.target.id && e.target.id.startsWith('c_')) { save(); render(); } });
+  $('reset').addEventListener('click', () => {
+    if (!confirm('이 케이스 정보를 지울까요? (내 이름은 남아요)')) return;
+    KEYS.filter(k => k !== 'agent').forEach(k => $('c_' + k).value = ''); save(); render();
+  });
+  $('tabs').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('.pane').forEach(p => p.classList.toggle('on', p.id === b.dataset.p));
+    scrollTo(0, 0);
+  });
+  document.addEventListener('click', async e => {
+    const b = e.target.closest('.cp'); if (!b) return;
+    const text = $(b.dataset.copy).textContent;
+    try { await navigator.clipboard.writeText(text); }
+    catch (err) { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+    b.textContent = '복사됨'; b.classList.add('done'); setTimeout(() => { b.textContent = '복사'; b.classList.remove('done'); }, 1500);
+  });
+}
+</script>
+</body>
+</html>

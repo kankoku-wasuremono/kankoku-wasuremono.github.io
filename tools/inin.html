@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>委任状の作成|韓国忘れ物レスキュー</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/guide.css?v=3">
+<style>
+/* お客さま用:忘れ物を代わりに受け取るための委任状(韓国語・日本語)をスマホで作って画像で送ってもらうページ。入力内容はどこにも送信しない */
+.f{margin-bottom:18px}
+.f label{display:block;font-size:15px;font-weight:500;margin-bottom:6px}
+.f .req{color:var(--dusk);font-size:12px;margin-left:8px;white-space:nowrap}
+.f .opt{color:var(--mute);font-size:12px;margin-left:8px;white-space:nowrap;font-weight:400}
+.f .hint{display:block;font-size:13px;color:var(--mute);font-weight:400}
+input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #c9cfd8;border-radius:2px;padding:10px 12px;min-height:48px}
+input:focus{border-color:var(--navy)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
+.box{border:1px solid var(--line);padding:clamp(18px,4vw,28px);margin:24px 0}
+.box h2{margin:0 0 14px;padding:0;border:0;font-size:18px}
+.sign{position:relative;border:1px solid #c9cfd8;background:#fff;touch-action:none;height:180px}
+.sign canvas{display:block;width:100%;height:100%;cursor:crosshair}
+.sign .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#9aa3af;font-size:15px;pointer-events:none}
+.mini{font:inherit;font-size:14px;color:var(--navy);background:#fff;border:1px solid var(--navy);padding:8px 14px;min-height:44px;cursor:pointer;margin-top:8px}
+.err{color:var(--dusk);font-size:14px;min-height:1.6em;margin:8px 0}
+.make{width:100%}
+#result{display:none}
+#result.on{display:block}
+#result img{width:100%;border:1px solid var(--line);margin:14px 0}
+.acts{display:grid;gap:10px}
+.acts .btn{width:100%}
+.acts .btn.line{background:#fff;color:var(--navy)}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="../"><b>韓国忘れ物レスキュー</b><span>Kankoku Wasuremono Rescue</span></a>
+  <a class="ig" href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener" aria-label="Instagram @wasuremono.seoul"><svg class="igi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>@wasuremono.seoul</span></a>
+</div></header>
+
+<main>
+  <h1>委任状の作成</h1>
+  <p class="lead">忘れ物を代わりに受け取るための委任状です。入力して、指で署名すると、韓国語と日本語の委任状が画像でできあがります。その画像をDMかメールで送ってください。</p>
+  <div class="note"><p>印刷もプリンターも不要です。入力した内容は、このページから送信されることはありません(画像を送るまで、運営者にも届きません)。</p></div>
+
+  <form id="f" onsubmit="return false" autocomplete="on">
+    <div class="box">
+      <h2>あなた(委任する人)</h2>
+      <div class="row">
+        <div class="f"><label for="nameJ">お名前<span class="req">必須</span></label><input id="nameJ" autocomplete="name" placeholder="例:田中 花子"></div>
+        <div class="f"><label for="nameR">ローマ字<span class="req">必須</span><span class="hint">パスポートと同じ表記</span></label><input id="nameR" autocapitalize="characters" placeholder="例:TANAKA HANAKO"></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="birth">生年月日<span class="opt">施設によって必要</span></label><input id="birth" type="date" autocomplete="bday"></div>
+        <div class="f"><label for="tel">連絡先(メールか電話)<span class="opt">任意</span></label><input id="tel" autocomplete="email"></div>
+      </div>
+    </div>
+    <div class="box">
+      <h2>忘れ物</h2>
+      <div class="f"><label for="item">忘れた物と特徴<span class="req">必須</span><span class="hint">例:黒の財布(Louis Vuitton)</span></label><input id="item"></div>
+      <div class="row">
+        <div class="f"><label for="place">場所(ホテル名など)<span class="req">必須</span></label><input id="place"></div>
+        <div class="f"><label for="date">忘れた日<span class="opt">任意</span></label><input id="date" type="date"></div>
+      </div>
+    </div>
+    <div class="box">
+      <h2>代理人(受け取りに行く人)</h2>
+      <div class="f"><label for="agent">代理人の名前<span class="req">必須</span><span class="hint">運営者から送られたリンクなら、最初から入っています</span></label><input id="agent"></div>
+    </div>
+    <div class="box">
+      <h2>署名</h2>
+      <p style="font-size:14px;color:var(--mute);margin:0 0 10px">枠の中に、指でお名前を書いてください。</p>
+      <div class="sign" id="sign"><canvas id="pad"></canvas><span class="ph" id="ph">ここに署名</span></div>
+      <button class="mini" type="button" id="clear">書き直す</button>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn make" type="button" id="make">委任状をつくる</button>
+  </form>
+
+  <section id="result" aria-live="polite">
+    <h2>できあがりました</h2>
+    <p>内容を確認して、画像を保存するか、そのまま共有してください。</p>
+    <img id="out" alt="作成した委任状">
+    <div class="acts">
+      <button class="btn" type="button" id="share">画像を共有する(DMで送る)</button>
+      <a class="btn line" id="dl" download="委任状.png" href="#">画像を保存する</a>
+      <a class="btn line" href="https://ig.me/m/wasuremono.seoul" target="_blank" rel="noopener">InstagramのDMを開く</a>
+    </div>
+    <p class="small" style="font-size:13px;color:var(--mute);margin-top:12px">iPhoneで保存ボタンが効かないときは、画像を長押しして「"写真"に保存」を選んでください。施設によっては、本人確認書類の写しを求められることがあります。必要なときだけ、運営者から別にご案内します。</p>
+  </section>
+</main>
+
+<footer>
+  <p>韓国忘れ物レスキュー|ソウル</p>
+  <p><a href="https://www.instagram.com/wasuremono.seoul/" target="_blank" rel="noopener">@wasuremono.seoul</a> ・ <a href="../policy.html">ご利用にあたって</a></p>
+</footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  /* 運営者が送るリンクの ?a=代理人&i=物&p=場所&d=日付 を最初から入れておく */
+  const q = new URLSearchParams(location.search);
+  [['a','agent'],['i','item'],['p','place'],['d','date']].forEach(([k, id]) => { if (q.get(k)) $(id).value = q.get(k); });
+
+  /* 署名パッド */
+  const pad = $('pad'), wrap = $('sign'), ctx = pad.getContext('2d');
+  let drawn = false, last = null;
+  const fit = () => {
+    const r = wrap.getBoundingClientRect(), dpr = Math.max(1, window.devicePixelRatio || 1);
+    const keep = drawn ? pad.toDataURL() : null;
+    pad.width = r.width * dpr; pad.height = r.height * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.lineWidth = 2.6; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#111';
+    if (keep) { const im = new Image(); im.onload = () => ctx.drawImage(im, 0, 0, r.width, r.height); im.src = keep; }
+  };
+  fit(); addEventListener('resize', fit);
+  const pt = e => { const r = pad.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  pad.addEventListener('pointerdown', e => { pad.setPointerCapture(e.pointerId); last = pt(e); drawn = true; $('ph').style.display = 'none'; ctx.beginPath(); ctx.arc(last[0], last[1], 1.2, 0, Math.PI * 2); ctx.fill(); });
+  pad.addEventListener('pointermove', e => { if (!last) return; const p = pt(e); ctx.beginPath(); ctx.moveTo(...last); ctx.lineTo(...p); ctx.stroke(); last = p; });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => pad.addEventListener(t, () => { last = null; }));
+  $('clear').addEventListener('click', () => { ctx.clearRect(0, 0, pad.width, pad.height); drawn = false; $('ph').style.display = ''; });
+
+  const ymd = (v, lang) => {
+    if (!v) return '';
+    const [y, m, d] = v.split('-').map(Number);
+    return lang === 'ko' ? y + '년 ' + m + '월 ' + d + '일' : y + '年' + m + '月' + d + '日';
+  };
+  const today = () => { const t = new Date(); return t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0'); };
+
+  /* 委任状の画像を描く(A4縦の比率) */
+  const render = v => {
+    const W = 1240, H = 1754, c = document.createElement('canvas'); c.width = W; c.height = H;
+    const g = c.getContext('2d');
+    const KO = '"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif';
+    const JA = '"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif';
+    g.fillStyle = '#fff'; g.fillRect(0, 0, W, H);
+    g.fillStyle = '#111'; g.textBaseline = 'alphabetic';
+    const M = 110; let y = 170;
+    g.textAlign = 'center';
+    g.font = '700 64px ' + KO; g.fillText('위 임 장', W / 2, y); y += 56;
+    g.font = '400 30px ' + JA; g.fillStyle = '#555'; g.fillText('委任状', W / 2, y); y += 80;
+    g.textAlign = 'left'; g.fillStyle = '#111';
+    const wrapText = (text, x, maxW, font, lh) => {
+      g.font = font; let line = '';
+      for (const ch of text) { if (g.measureText(line + ch).width > maxW && line) { g.fillText(line, x, y); y += lh; line = ch; } else line += ch; }
+      if (line) { g.fillText(line, x, y); y += lh; }
+    };
+    const section = (ko, ja) => {
+      g.fillStyle = '#0b2b5c'; g.fillRect(M, y - 34, W - M * 2, 50);
+      g.fillStyle = '#fff'; g.font = '700 28px ' + KO; g.fillText(ko, M + 20, y);
+      const kw = g.measureText(ko).width; g.font = '400 22px ' + JA; g.fillText(ja, M + 20 + kw + 24, y);
+      g.fillStyle = '#111'; y += 62;
+    };
+    const row = (ko, ja, val) => {
+      g.font = '700 26px ' + KO; g.fillText(ko, M + 10, y);
+      g.font = '400 18px ' + JA; g.fillStyle = '#666'; g.fillText(ja, M + 10, y + 26); g.fillStyle = '#111';
+      const top = y; wrapText(val || '-', M + 300, W - M * 2 - 300, '500 28px ' + JA + ',' + KO, 40);
+      y = Math.max(y, top + 40) + 22;
+      g.strokeStyle = '#dfe3e9'; g.lineWidth = 1; g.beginPath(); g.moveTo(M, y - 30); g.lineTo(W - M, y - 30); g.stroke();
+      y += 10;
+    };
+    section('위임인 (본인)', '委任する人(本人)');
+    row('성명', '氏名', v.nameJ + ' / ' + v.nameR);
+    row('국적', '国籍', '일본 (日本)');
+    row('생년월일', '生年月日', v.birth ? ymd(v.birth, 'ko') : '');
+    row('연락처', '連絡先', v.tel);
+    y += 10;
+    section('수임인 (대리인)', '代理人');
+    row('성명', '氏名', v.agent);
+    y += 10;
+    section('분실물', '忘れ物');
+    row('물품', '品物', v.item);
+    row('분실 장소', '場所', v.place);
+    row('분실일', '忘れた日', v.date ? ymd(v.date, 'ko') : '');
+    y += 20;
+    wrapText('본인은 위 수임인에게 위 분실물의 확인, 수령 및 일본으로의 발송에 관한 일체의 권한을 위임합니다.', M, W - M * 2, '500 30px ' + KO, 46);
+    y += 4;
+    g.fillStyle = '#555';
+    wrapText('私は、上記の代理人に、上記の忘れ物の確認・受け取り・日本への発送に関する一切の権限を委任します。', M, W - M * 2, '400 24px ' + JA, 38);
+    g.fillStyle = '#111';
+    y += 50;
+    g.font = '500 28px ' + KO; g.fillText('작성일 (作成日)  ' + ymd(today(), 'ko'), M, y); y += 70;
+    g.font = '700 28px ' + KO; g.fillText('위임인 서명 (署名)', M, y);
+    const sx = M + 320, sy = y - 110, sw = 520, sh = 170;
+    g.drawImage(pad, sx, sy, sw, sh);
+    g.strokeStyle = '#111'; g.lineWidth = 2; g.beginPath(); g.moveTo(sx, y + 14); g.lineTo(sx + sw, y + 14); g.stroke();
+    const end = y + 150;
+    g.font = '400 20px ' + JA; g.fillStyle = '#888'; g.textAlign = 'right';
+    g.fillText('韓国忘れ物レスキュー  @wasuremono.seoul', W - M, end - 40);
+    /* 余白を切り詰める */
+    const out = document.createElement('canvas'); out.width = W; out.height = end;
+    out.getContext('2d').drawImage(c, 0, 0);
+    return out;
+  };
+
+  let blob = null;
+  $('make').addEventListener('click', () => {
+    const v = {}; ['nameJ','nameR','birth','tel','item','place','date','agent'].forEach(k => v[k] = $(k).value.trim());
+    const miss = [['nameJ','お名前'],['nameR','ローマ字'],['item','忘れた物'],['place','場所'],['agent','代理人の名前']].filter(([k]) => !v[k]).map(([, l]) => l);
+    if (miss.length) { $('err').textContent = '入力されていない項目があります:' + miss.join('、'); return; }
+    if (!drawn) { $('err').textContent = '署名を書いてください。'; return; }
+    $('err').textContent = '';
+    const c = render(v);
+    $('out').src = c.toDataURL('image/png');
+    $('dl').href = $('out').src;
+    c.toBlob(b => { blob = b; }, 'image/png');
+    $('result').classList.add('on');
+    $('result').scrollIntoView({ behavior: 'smooth' });
+  });
+  $('share').addEventListener('click', async () => {
+    if (!blob) return;
+    const file = new File([blob], 'inin.png', { type: 'image/png' });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      try { await navigator.share({ files: [file], title: '委任状' }); } catch (e) {}
+    } else {
+      $('dl').click();
+    }
+  });
+}
+</script>
+</body>
+</html>
